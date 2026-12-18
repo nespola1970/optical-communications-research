@@ -22,3 +22,31 @@ Research publications and technical guides based on the work of Antonino Nespola
 [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=F6B-wsAAAAAJ) · [Institutional research archive](https://iris.polito.it/cris/rp/rp10160)
 
 This independently curated guide is under development. Cite the original publications for scientific findings. Bibliographic verification is ongoing.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Optical Communications Research",
+  "url": "https://nespola1970.github.io/optical-communications-research/",
+  "inLanguage": "en",
+  "description": "Curated bibliography and technical guides on optical and quantum communications.",
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Optical communications"
+    },
+    {
+      "@type": "Thing",
+      "name": "Quantum communications"
+    },
+    {
+      "@type": "Person",
+      "name": "Antonino Nespola",
+      "sameAs": [
+        "https://scholar.google.com/citations?hl=en&user=F6B-wsAAAAAJ"
+      ]
+    }
+  ]
+}
+</script>
