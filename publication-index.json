@@ -1,5 +1,5 @@
 {
-  "description": "Provisional DOI index extracted from the curated bibliography. Author lists and identifiers require individual verification before citation.",
+  "description": "Provisional DOI index synchronized with the central bibliography; verify individual publisher metadata before citation.",
   "source": "publications.md",
   "records": [
     {
@@ -96,6 +96,22 @@
       "doi": "10.1109/JLT.2014.2386653",
       "url": "https://doi.org/10.1109/JLT.2014.2386653",
       "topic": "Coherent DSP",
+      "verification": "pending individual publisher verification"
+    },
+    {
+      "title": "ML-Aided Transponder-Native SOP Sensing for Proactive Restoration in Live Metro Data Center Xchange",
+      "year": 2026,
+      "doi": "10.1364/eceoc.2026.tu2_ex13",
+      "url": "https://doi.org/10.1364/eceoc.2026.tu2_ex13",
+      "topic": "Optical networking and telemetry",
+      "verification": "pending individual publisher verification"
+    },
+    {
+      "title": "Intent-Driven Slicing Across Federated Compute and Optical Transport Networks",
+      "year": 2026,
+      "doi": "10.1364/ofc.2026.m3z.6",
+      "url": "https://doi.org/10.1364/ofc.2026.m3z.6",
+      "topic": "Optical networking and telemetry",
       "verification": "pending individual publisher verification"
     },
     {
@@ -267,6 +283,14 @@
       "verification": "pending individual publisher verification"
     },
     {
+      "title": "Enabling Per-Subcarrier Telemetry in DSCM-Based Transceivers within Disaggregated SDN Architectures",
+      "year": 2026,
+      "doi": "10.1109/icton71309.2026.11704896",
+      "url": "https://doi.org/10.1109/icton71309.2026.11704896",
+      "topic": "Additional institutional records",
+      "verification": "pending individual publisher verification"
+    },
+    {
       "title": "Universal MEMS platforms for passive RF components: suspended inductors and variable capacitors",
       "year": 1998,
       "doi": "10.1109/MEMSYS.1998.659724",
@@ -288,6 +312,30 @@
       "doi": "10.1049/ip-opt:19990457",
       "url": "https://doi.org/10.1049/ip-opt:19990457",
       "topic": "Photodetectors and MEMS",
+      "verification": "pending individual publisher verification"
+    },
+    {
+      "title": "Transmission of 61 C-band Channels with L-band Interferers over Record 618km of Hollow-Core-Fiber",
+      "year": 2020,
+      "doi": "10.1364/OFC.2020.Th4B.5",
+      "url": "https://doi.org/10.1364/OFC.2020.Th4B.5",
+      "topic": "Hollow-core fiber transmission",
+      "verification": "pending individual publisher verification"
+    },
+    {
+      "title": "Transmission of 61 C-Band Channels Over Record Distance of Hollow-Core-Fiber With L-Band Interferers",
+      "year": 2021,
+      "doi": "10.1109/JLT.2020.3047670",
+      "url": "https://doi.org/10.1109/JLT.2020.3047670",
+      "topic": "Hollow-core fiber transmission",
+      "verification": "pending individual publisher verification"
+    },
+    {
+      "title": "Ultra-Long-Haul WDM Transmission in a Reduced Inter-Modal Interference NANF Hollow-Core Fiber",
+      "year": 2021,
+      "doi": "10.1364/OFC.2021.F3B.5",
+      "url": "https://doi.org/10.1364/OFC.2021.F3B.5",
+      "topic": "Hollow-core fiber transmission",
       "verification": "pending individual publisher verification"
     }
   ]
