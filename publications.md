@@ -86,6 +86,16 @@ The following titles and coauthorship are listed in the [institutional archive](
 - Nespola, A.; Chau, T.; Wu, M. C.; Ghione, G. (1999). [Analysis of failure mechanisms in velocity-matched distributed photodetectors](https://doi.org/10.1049/ip-opt:19990457).
 - Islam et al. (1999). [Distributed Balanced Photodetectors for High-Performance RF Photonic Links](https://citeseerx.ist.psu.edu/document?doi=f2862a1fc5655c48ea5716b7adf19855815a1de8&repid=rep1&type=pdf). IEEE Photonics Technology Letters 11(4), 457.
 
+- Islam, M. S.; Jung, T.; Itoh, T.; Wu, M. C.; Nespola, A.; Sivco, D. L.; Cho, A. Y. (2002). [High Power and Highly Linear Monolithically Integrated Distributed Balanced Photodetectors](https://www.ece.ucdavis.edu/~saif/pub/papers/JLT-02.pdf). Journal of Lightwave Technology 20(2), 285–295.
+
+## Historical records awaiting individual publisher verification
+
+The following three records are listed on the [author's ResearchGate publication profile](https://www.researchgate.net/profile/Antonino-Nespola/2). Publisher identifiers remain to be confirmed.
+
+- Islam et al. (2000). Correlation between the failure mechanism and dark currents of high power photodetectors.
+- Wu et al. (1998). Recent progresses in high frequency, high power photodetectors.
+- Curri, V.; Nespola, A.; Tenenbaum, S. (2004). Optimization of hybrid fiber amplifiers on dispersion managed links.
+
 ## Bibliographic sources
 
 - [Politecnico di Torino institutional research archive](https://iris.polito.it/cris/rp/rp10160)
