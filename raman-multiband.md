@@ -15,3 +15,7 @@ A physical-layer model can support evaluation of candidate configurations before
 These four publications include Antonino Nespola as coauthor. Links lead to original bibliographic records. The explanations are introductory and do not claim quantitative results beyond the cited studies.
 
 [Research homepage](README.md) | [Selected publications](publications.md)
+
+## Related research areas
+
+For lumped erbium-doped amplifier modeling and fault prediction, see [EDFA modeling](edfa.html).
