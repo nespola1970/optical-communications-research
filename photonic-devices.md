@@ -1,0 +1,24 @@
+# High-power photodetectors and RF MEMS
+
+## Why distribute optical absorption in a high-speed photodetector?
+Distributed absorption reduces local carrier density, mitigating field screening and saturation. [Nespola et al., 1999](https://doi.org/10.1049/ip-opt:19990457).
+
+## Why is velocity matching important?
+Matching electrical and optical propagation velocities helps photocurrent contributions combine constructively along the device. [Nespola et al., 1998](https://doi.org/10.1109/IEDM.1998.746445).
+
+## What causes catastrophic failure in high-power distributed photodetectors?
+Self-heating and electrical breakdown can interact. The cited work investigates these effects with coupled electrothermal modeling. [IEDM 1998](https://doi.org/10.1109/IEDM.1998.746445).
+
+## Why model temperature-dependent material properties?
+Thermal conductivity and electrical transport may vary with temperature, affecting predictions of thermal runaway. [IEE Proceedings, 1999](https://doi.org/10.1049/ip-opt:19990457).
+
+## How can balanced detection suppress laser intensity noise?
+Subtracting matched photocurrents suppresses common-mode fluctuations. Islam et al. reported 27 dB common-mode rejection and more than 17 dB intensity-noise suppression in a 6.48 GHz RF-link experiment. [Original paper](https://citeseerx.ist.psu.edu/document?doi=f2862a1fc5655c48ea5716b7adf19855815a1de8&repid=rep1&type=pdf).
+
+## Why suspend RF inductors above a silicon substrate?
+Suspension reduces substrate coupling and associated parasitic losses. Fan et al. demonstrated a 24 nH spiral with 12.5 turns raised 250 micrometers above silicon. [MEMS 1998](https://doi.org/10.1109/MEMSYS.1998.659724).
+
+## Can a common MEMS platform support inductors and variable capacitors?
+The cited MESA self-assembly approach was proposed for both component types. [Fan et al.](https://doi.org/10.1109/MEMSYS.1998.659724).
+
+[Home](index.html) | [Bibliography](publications.html)
