@@ -6,21 +6,38 @@ description: Scientific publications and technical guides on optical fiber syste
 
 Research publications and technical guides based on the work of Antonino Nespola and collaborators.
 
-## Explore by topic
+## Explore the research
+
+### Optical transmission and amplification
+
+- [Coherent optical transmission and DSP](coherent-dsp.html) — modulation, equalization and carrier recovery.
+- [Raman amplification and multiband transmission](raman-multiband.html) — wideband systems, ISRS and Raman control.
+- [EDFA modeling and digital twins](edfa.html) — amplifier behavior and fault prediction.
+- [Hollow-core fiber transmission](hollow-core-fiber.html) — propagation and transmission experiments.
+
+### Optical monitoring, control and sensing
+
+- [Optical performance monitoring](optical-monitoring.html) — longitudinal power profiles and nonlinear SNR.
+- [End-to-end optical telemetry and fiber sensing](telemetry-sensing.html) — network-wide telemetry, control, environmental sensing and resilience.
+
+### Short-reach links and devices
+
+- [Datacenter VCSEL-MMF interconnects](datacenter-interconnects.html) — high-speed short-reach transmission.
+- [Polymer optical fibers](polymer-fiber.html) — access and home networking.
+- [High-power photodetectors and RF MEMS](photonic-devices.html) — device physics and components.
+
+### Quantum communications
+
+- [Quantum-classical coexistence](quantum-coexistence.html) — entanglement distribution and optical filtering.
+
+### Research index
 
 - [Selected scientific publications](publications.html)
 - [Research questions](research-questions.html)
-- [Raman amplification and multiband transmission](raman-multiband.html)
-- [Coherent optical transmission and DSP](coherent-dsp.html)
-- [Polymer optical fibers](polymer-fiber.html)
-- [Quantum-classical coexistence](quantum-coexistence.html)
+- [Machine-readable bibliography](publication-index.json)
+- [BibTeX discovery index](publications.bib)
 
-- [EDFA modeling and digital twins](edfa.html)
-- [Hollow-core fiber transmission](hollow-core-fiber.html)
-- [Datacenter VCSEL-MMF interconnects](datacenter-interconnects.html)
-- [End-to-end optical telemetry and fiber sensing](telemetry-sensing.html)
-- [Optical performance monitoring and telemetry](optical-monitoring.html)
-- [High-power photodetectors and RF MEMS](photonic-devices.html)
+Papers may be relevant to multiple topics; the central bibliography is the reference index, while thematic guides cross-link related work.
 
 ## Author and sources
 
