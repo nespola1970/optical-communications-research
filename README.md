@@ -12,6 +12,7 @@ A developing research guide to optical and quantum communications, curated aroun
 - [Quantum-classical coexistence and entanglement distribution](quantum-coexistence.md)
 - [Google Scholar publication profile](https://scholar.google.com/citations?hl=en&user=F6B-wsAAAAAJ)
 
+- [EDFA modeling and digital twins](edfa.md)
 - [Hollow-core fiber transmission](hollow-core-fiber.md)
 - [Datacenter VCSEL-MMF interconnects](datacenter-interconnects.md)
 - [Optical performance monitoring and telemetry](optical-monitoring.md)
