@@ -65,6 +65,9 @@ Initial DOI-linked bibliography of works coauthored by Antonino Nespola. This is
 
 - Nespola et al. (2006). [Demonstration of an Extended Reach (425m) Ethernet System over Large Core Polymer Optical Fibers for Access/Edge Networks](https://opg.optica.org/abstract.cfm?uri=NFOEC-2006-JThB77).
 
+- Cárdenas, D.; Nespola, A.; Spalla, P.; Abrate, S.; Gaudino, R. (2006). [A Media Converter Prototype for 10-Mb/s Ethernet Transmission Over 425 m of Large-Core Step-Index Polymer Optical Fiber](https://doi.org/10.1109/JLT.2006.884566). Journal of Lightwave Technology 24(12), 4946–4952.
+- Nespola, A.; Camatel, S.; Abrate, S.; Cárdenas, D.; Gaudino, R. (2007). [Equalization Techniques for 100Mb/s Data Rates on SI-POF for Optical Short Reach Applications](https://opg.optica.org/abstract.cfm?uri=ofc-2007-OMR1). OFC, OMR1.
+
 ## Additional institutional records
 
 The following titles and coauthorship are listed in the [institutional archive](https://iris.polito.it/cris/rp/rp10160). Individual DOI verification is pending.
