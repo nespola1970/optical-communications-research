@@ -43,3 +43,7 @@ Changes in optical observables can reveal external perturbations; interpretation
 Models of expected amplifier behavior can provide features or reference trajectories for anomaly detection. [Related publication](https://doi.org/10.1109/JLT.2026.3655186).
 
 [Home](index.html) | [Bibliography](publications.html)
+
+## Related research areas
+
+For network-wide telemetry, environmental sensing and resilience, see [End-to-end telemetry and fiber sensing](telemetry-sensing.html). For amplifier-specific fault prediction, see [EDFA modeling](edfa.html).
