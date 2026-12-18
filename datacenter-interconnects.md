@@ -35,3 +35,7 @@ A back-to-back reference helps distinguish transceiver limitations from addition
 The excited mode distribution influences modal dispersion and received power. [Related research](https://doi.org/10.1109/optima67660.2025.11380308).
 
 [Home](index.html) | [Bibliography](publications.html)
+
+## Related research areas
+
+For photodetector device physics, see [Photodetectors and MEMS](photonic-devices.html). For polymer fiber links, see [Polymer optical fibers](polymer-fiber.html).
