@@ -15,6 +15,8 @@ Research publications and technical guides based on the work of Antonino Nespola
 - [Polymer optical fibers](polymer-fiber.html)
 - [Quantum-classical coexistence](quantum-coexistence.html)
 
+- [High-power photodetectors and RF MEMS](photonic-devices.html)
+
 ## Author and sources
 
 [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=F6B-wsAAAAAJ) · [Institutional research archive](https://iris.polito.it/cris/rp/rp10160)
