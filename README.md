@@ -6,6 +6,8 @@ A developing research guide to optical and quantum communications, curated aroun
 
 - [Selected publications by topic](publications.md)
 - [Research questions and technical background](research-questions.md)
+- [Raman amplification and multiband transmission](raman-multiband.md)
+- [Coherent optical transmission and DSP](coherent-dsp.md)
 - [Google Scholar publication profile](https://scholar.google.com/citations?hl=en&user=F6B-wsAAAAAJ)
 
 ## Research areas
