@@ -1,0 +1,34 @@
+# End-to-end optical network telemetry and fiber sensing
+
+## Publications
+
+- Ambrosone et al. (2026). [Enabling Real-Time Optical Networks as Distributed Sensors via Open-Source Telemetry Architecture](https://doi.org/10.1364/JOCN.587846).
+- Schips et al. (2025). [Control and Telemetry in Optical Multiplex Section Enhanced by OpenConfig Model](https://doi.org/10.1109/icton67126.2025.11125126).
+- Ambrosone et al. (2025). [Dynamic Service Provisioning and Control Relying on Time-Varying Telemetry-Driven QoT Digital-Twin](https://doi.org/10.23919/ondm65745.2025.11029362).
+- Clivati et al. (2025). [Proactive Sensing of Environmental Events Through Optical Data Networks: a Path to Intelligent Resilience](https://doi.org/10.1109/ecoc66593.2025.11263064).
+- Schips et al. (2026). Enabling Per-Subcarrier Telemetry in DSCM-Based Transceivers within Disaggregated SDN Architectures (individual record verification pending).
+- Clivati et al. (2026). Seismic monitoring and cable supervision on optical data networks: requirements, challenges, and results (individual record verification pending).
+
+## Research questions
+
+### What is end-to-end optical network telemetry?
+Collection and correlation of operational measurements across transceivers, optical line systems and network domains to characterize service performance.
+
+### How can open telemetry support fiber sensing?
+Time-series measurements from optical equipment can reveal perturbations affecting the transmission path. Sensitivity, localization and bandwidth depend on the observable and measurement architecture.
+
+### How does telemetry support network resilience?
+Monitoring can support detection of abnormal conditions and inform protective actions or service restoration.
+
+### Why collect per-subcarrier telemetry?
+Subcarrier-resolved measurements can distinguish impairments affecting individual digital subchannels that aggregate measurements may conceal.
+
+### How does telemetry support a dynamic QoT digital twin?
+Operational measurements can update model inputs and enable time-dependent estimates of transmission quality.
+
+### Is end-to-end sensing equivalent to distributed acoustic sensing?
+No. End-to-end observables may integrate perturbations along a path, whereas distributed acoustic sensing can provide spatially resolved measurements. Localization requires appropriate additional information or measurement methods.
+
+These explanations provide general engineering context. Consult the original papers for demonstrated capabilities and experimental results.
+
+[Home](index.html) | [Bibliography](publications.html) | [Longitudinal power monitoring](optical-monitoring.html)
