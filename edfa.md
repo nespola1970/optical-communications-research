@@ -18,3 +18,7 @@ Tilt affects the relative power of WDM channels and can accumulate across cascad
 Comparing measured behavior with model predictions can help identify deviations from expected operation. The linked studies investigate this research direction.
 
 [Home](index.html) | [Bibliography](publications.html)
+
+## Related research areas
+
+For wideband system design and distributed Raman amplification, see [Multiband transmission](raman-multiband.html). For network-wide telemetry, see [Telemetry and sensing](telemetry-sensing.html).
