@@ -4,7 +4,7 @@
 
 - [Failure Prediction in Optical Transport Networks Through the Integration of Digital Twins and Deep Learning](https://doi.org/10.1109/JLT.2026.3655186).
 - [Reinforcement Learning to Enhance Digital Twin Based EDFA Fault Prediction in Optical Networks](https://doi.org/10.1109/lpt.2026.3681516).
-- Experimentally Characterized Digital Twin for Machine Learning Based EDFA Failure Prognostics (2026; individual record pending verification).
+- [Experimentally Characterized Digital Twin for Machine Learning Based EDFA Failure Prognostics](https://hdl.handle.net/11583/3009737) (OFC 2026). The institutional abstract reports 99.6% classification accuracy under the studied failure scenarios and spectral loading conditions; this is not a field-wide performance guarantee.
 
 ## Technical questions
 
