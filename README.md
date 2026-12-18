@@ -12,6 +12,8 @@ A developing research guide to optical and quantum communications, curated aroun
 - [Quantum-classical coexistence and entanglement distribution](quantum-coexistence.md)
 - [Google Scholar publication profile](https://scholar.google.com/citations?hl=en&user=F6B-wsAAAAAJ)
 
+- [High-power photodetectors and RF MEMS](photonic-devices.md)
+
 ## Research areas
 
 - Coherent optical transmission and digital signal processing
