@@ -79,6 +79,13 @@ The following titles and coauthorship are listed in the [institutional archive](
 - Schips et al. (2026). Model Validation of DSCM Transceivers from B2B Characterization for Disaggregated Optical Networks.
 - Clivati et al. (2026). Seismic monitoring and cable supervision on optical data networks: requirements, challenges, and results.
 
+## Photodetectors and MEMS
+
+- Fan, L.; Chen, R. T.; Nespola, A.; Wu, M. C. (1998). [Universal MEMS platforms for passive RF components: suspended inductors and variable capacitors](https://doi.org/10.1109/MEMSYS.1998.659724).
+- Nespola et al. (1998). [Failure analysis of travelling wave MSM distributed photodetectors](https://doi.org/10.1109/IEDM.1998.746445).
+- Nespola, A.; Chau, T.; Wu, M. C.; Ghione, G. (1999). [Analysis of failure mechanisms in velocity-matched distributed photodetectors](https://doi.org/10.1049/ip-opt:19990457).
+- Islam et al. (1999). [Distributed Balanced Photodetectors for High-Performance RF Photonic Links](https://citeseerx.ist.psu.edu/document?doi=f2862a1fc5655c48ea5716b7adf19855815a1de8&repid=rep1&type=pdf). IEEE Photonics Technology Letters 11(4), 457.
+
 ## Bibliographic sources
 
 - [Politecnico di Torino institutional research archive](https://iris.polito.it/cris/rp/rp10160)
