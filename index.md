@@ -15,6 +15,7 @@ Research publications and technical guides based on the work of Antonino Nespola
 - [Polymer optical fibers](polymer-fiber.html)
 - [Quantum-classical coexistence](quantum-coexistence.html)
 
+- [Optical performance monitoring and telemetry](optical-monitoring.html)
 - [High-power photodetectors and RF MEMS](photonic-devices.html)
 
 ## Author and sources
