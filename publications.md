@@ -44,6 +44,25 @@ Initial DOI-linked bibliography of works coauthored by Antonino Nespola. This is
 - Rosa Brusin et al. (2025). [DMT vs PAM: an Experimental Comparison over VCSEL-MMF Links for Intra-Datacenter Connections](https://doi.org/10.1109/ECOC66593.2025.11263289).
 - Rosa Brusin et al. (2025). [Performance analysis of 200G transceivers for next-generation intra-datacenter VCSEL-MMF links](https://doi.org/10.1364/oe.565296).
 
+## Raman amplification and multiband transmission
+
+- Borraccini et al. (2021). [Autonomous Raman Amplifiers in Multi-Band Software-Defined Optical Transport Networks](https://hdl.handle.net/11583/2904474).
+- Borraccini et al. (2021). [Autonomous Raman Amplifiers using Standard Integrated Network Equipment](https://hdl.handle.net/11583/2917272).
+- Rosa Brusin et al. (2024). [ML-Based Spectral Power Profiles Prediction in Presence of ISRS for Ultra-Wideband Transmission](https://doi.org/10.1109/JLT.2023.3301897).
+- Borraccini et al. (2023). [Experimental Demonstration of Partially Disaggregated Optical Network Control Using the Physical Layer Digital Twin](https://doi.org/10.1109/tnsm.2023.3288823).
+
+## Additional coherent transmission and DSP
+
+- Nespola et al. (2015). [Experimental validation of the EGN-model in uncompensated optical links](https://doi.org/10.1364/OFC.2015.Th4D.2).
+- Sambo et al. (2023). [Field Trial of SDN-Controlled Probabilistic Constellation Shaping Supporting Multiple Rates Over a Coupled-Core Multi-Core Fiber](https://doi.org/10.1109/JLT.2023.3265277).
+- Neves et al. (2021). [Joint Carrier-Phase Estimation for Digital Subcarrier Multiplexing Systems With Symbol-Rate Optimization](https://doi.org/10.1109/jlt.2021.3104523).
+- Ziaie et al. (2019). [Adaptive Stokes-Based Polarization Demultiplexing for Long-Haul Multi-Subcarrier Systems](https://doi.org/10.1109/LPT.2019.2906858).
+
+## Polymer optical fibers
+
+- Nespola et al. (2010). [A New Physical Layer Capable of Record Gigabit Transmission Over 1 mm Step Index Polymer Optical Fiber](https://doi.org/10.1109/JLT.2010.2072491).
+- Nespola et al. (2010). [High-Speed Communications Over Polymer Optical Fibers for In-Building Cabling and Home Networking](https://doi.org/10.1109/JPHOT.2010.2048202).
+
 ## Bibliographic sources
 
 - [Politecnico di Torino institutional research archive](https://iris.polito.it/cris/rp/rp10160)
