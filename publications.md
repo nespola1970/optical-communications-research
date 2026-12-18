@@ -63,6 +63,19 @@ Initial DOI-linked bibliography of works coauthored by Antonino Nespola. This is
 - Nespola et al. (2010). [A New Physical Layer Capable of Record Gigabit Transmission Over 1 mm Step Index Polymer Optical Fiber](https://doi.org/10.1109/JLT.2010.2072491).
 - Nespola et al. (2010). [High-Speed Communications Over Polymer Optical Fibers for In-Building Cabling and Home Networking](https://doi.org/10.1109/JPHOT.2010.2048202).
 
+- Nespola et al. (2006). [Demonstration of an Extended Reach (425m) Ethernet System over Large Core Polymer Optical Fibers for Access/Edge Networks](https://opg.optica.org/abstract.cfm?uri=NFOEC-2006-JThB77).
+
+## Additional institutional records
+
+The following titles and coauthorship are listed in the [institutional archive](https://iris.polito.it/cris/rp/rp10160). Individual DOI verification is pending.
+
+- Pilori et al. (2026). Accuracy of LPM-based NLI Estimation over a Heterogeneous Link.
+- Schips et al. (2026). Enabling Per-Subcarrier Telemetry in DSCM-Based Transceivers within Disaggregated SDN Architectures.
+- Mohamed et al. (2026). Experimentally Characterized Digital Twin for Machine Learning Based EDFA Failure Prognostics.
+- Rosa Brusin et al. (2026). High-Speed Intra-Datacenter Connections Based on VCSEL-MMF Links: Advances and Solutions.
+- Schips et al. (2026). Model Validation of DSCM Transceivers from B2B Characterization for Disaggregated Optical Networks.
+- Clivati et al. (2026). Seismic monitoring and cable supervision on optical data networks: requirements, challenges, and results.
+
 ## Bibliographic sources
 
 - [Politecnico di Torino institutional research archive](https://iris.polito.it/cris/rp/rp10160)
