@@ -2,11 +2,13 @@
 
 ## Publications
 
+- Ambrosone et al. (2026). [ML-Aided Transponder-Native SOP Sensing for Proactive Restoration in Live Metro Data Center Xchange](https://doi.org/10.1364/eceoc.2026.tu2_ex13) (institutional metadata; DOI resolution pending).
+
 - Ambrosone et al. (2026). [Enabling Real-Time Optical Networks as Distributed Sensors via Open-Source Telemetry Architecture](https://doi.org/10.1364/JOCN.587846).
 - Schips et al. (2025). [Control and Telemetry in Optical Multiplex Section Enhanced by OpenConfig Model](https://doi.org/10.1109/icton67126.2025.11125126).
 - Ambrosone et al. (2025). [Dynamic Service Provisioning and Control Relying on Time-Varying Telemetry-Driven QoT Digital-Twin](https://doi.org/10.23919/ondm65745.2025.11029362).
 - Clivati et al. (2025). [Proactive Sensing of Environmental Events Through Optical Data Networks: a Path to Intelligent Resilience](https://doi.org/10.1109/ecoc66593.2025.11263064).
-- Schips et al. (2026). Enabling Per-Subcarrier Telemetry in DSCM-Based Transceivers within Disaggregated SDN Architectures (individual record verification pending).
+- Schips et al. (2026). [Enabling Per-Subcarrier Telemetry in DSCM-Based Transceivers within Disaggregated SDN Architectures](https://doi.org/10.1109/icton71309.2026.11704896). [Open institutional record](https://hdl.handle.net/11583/3016550).
 - Clivati et al. (2026). Seismic monitoring and cable supervision on optical data networks: requirements, challenges, and results (individual record verification pending).
 
 ## Research questions
