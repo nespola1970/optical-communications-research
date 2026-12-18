@@ -96,6 +96,13 @@ The following three records are listed on the [author's ResearchGate publication
 - Wu et al. (1998). Recent progresses in high frequency, high power photodetectors.
 - Curri, V.; Nespola, A.; Tenenbaum, S. (2004). Optimization of hybrid fiber amplifiers on dispersion managed links.
 
+## Hollow-core fiber transmission
+
+- Nespola et al. (2019). [Record PM-16QAM and PM-QPSK transmission distance (125 and 340 km) over hollow-core-fiber](https://hdl.handle.net/11583/2948098).
+- Nespola et al. (2020). [Transmission of 61 C-band Channels with L-band Interferers over Record 618km of Hollow-Core-Fiber](https://doi.org/10.1364/OFC.2020.Th4B.5).
+- Nespola et al. (2021). [Transmission of 61 C-Band Channels Over Record Distance of Hollow-Core-Fiber With L-Band Interferers](https://doi.org/10.1109/JLT.2020.3047670).
+- Nespola et al. (2021). [Ultra-Long-Haul WDM Transmission in a Reduced Inter-Modal Interference NANF Hollow-Core Fiber](https://doi.org/10.1364/OFC.2021.F3B.5).
+
 ## Bibliographic sources
 
 - [Politecnico di Torino institutional research archive](https://iris.polito.it/cris/rp/rp10160)
