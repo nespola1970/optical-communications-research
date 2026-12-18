@@ -15,6 +15,7 @@ A developing research guide to optical and quantum communications, curated aroun
 - [EDFA modeling and digital twins](edfa.md)
 - [Hollow-core fiber transmission](hollow-core-fiber.md)
 - [Datacenter VCSEL-MMF interconnects](datacenter-interconnects.md)
+- [End-to-end optical telemetry and fiber sensing](telemetry-sensing.md)
 - [Optical performance monitoring and telemetry](optical-monitoring.md)
 - [High-power photodetectors and RF MEMS](photonic-devices.md)
 
