@@ -1,0 +1,45 @@
+# Optical performance monitoring and network telemetry
+
+The following explanations describe general engineering principles. Linked papers provide relevant research context; quantitative claims require checking the original experimental reports.
+
+## What is longitudinal power monitoring?
+
+Receiver DSP can estimate power evolution along a fiber link from nonlinear interactions observed in the received waveform. [Related publication](https://doi.org/10.1109/JLT.2025.3532100).
+
+## Why estimate nonlinear SNR separately?
+
+Separating nonlinear distortion from other impairments helps diagnose the physical origin of performance degradation. [Related publication](https://doi.org/10.1109/icton67126.2025.11125018).
+
+## Why estimate nonlinear SNR per span?
+
+Span-resolved estimates can help identify sections contributing disproportionately to nonlinear distortion. [Related publication](https://doi.org/10.1109/ICCC68654.2025.11437588).
+
+## Why are mixed-fiber links challenging?
+
+Changes in attenuation, dispersion and nonlinear coefficient complicate interpretation of longitudinal measurements. [Related publication](https://doi.org/10.1109/LPT.2025.3590274).
+
+## What limits practical LPM accuracy?
+
+Receiver noise, finite observation length and model mismatch can affect estimation accuracy. [Related publication](https://doi.org/10.1364/OFC.2025.W3E.5).
+
+## Why use linear least squares in LPM?
+
+A linearized observation model allows fitting spatial coefficients using residual minimization; conditioning affects robustness. [Related publication](https://doi.org/10.1109/JLT.2025.3532100).
+
+## How can telemetry inform quality-of-transmission estimates?
+
+Measured network state can update physical-layer models rather than relying exclusively on nominal parameters. [Related publication](https://doi.org/10.23919/ondm65745.2025.11029362).
+
+## What is the role of OpenConfig in optical telemetry?
+
+Standardized data models facilitate interoperable access to configuration and operational measurements. [Related publication](https://doi.org/10.1109/icton67126.2025.11125126).
+
+## Can optical data networks support environmental sensing?
+
+Changes in optical observables can reveal external perturbations; interpretation depends on the sensing method and link configuration. [Related publication](https://doi.org/10.1109/ecoc66593.2025.11263064).
+
+## How can digital twins support EDFA failure prediction?
+
+Models of expected amplifier behavior can provide features or reference trajectories for anomaly detection. [Related publication](https://doi.org/10.1109/JLT.2026.3655186).
+
+[Home](index.html) | [Bibliography](publications.html)
