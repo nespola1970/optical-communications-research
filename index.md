@@ -18,6 +18,7 @@ Research publications and technical guides based on the work of Antonino Nespola
 - [EDFA modeling and digital twins](edfa.html)
 - [Hollow-core fiber transmission](hollow-core-fiber.html)
 - [Datacenter VCSEL-MMF interconnects](datacenter-interconnects.html)
+- [End-to-end optical telemetry and fiber sensing](telemetry-sensing.html)
 - [Optical performance monitoring and telemetry](optical-monitoring.html)
 - [High-power photodetectors and RF MEMS](photonic-devices.html)
 
