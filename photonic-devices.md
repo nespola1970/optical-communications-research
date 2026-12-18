@@ -21,4 +21,14 @@ Suspension reduces substrate coupling and associated parasitic losses. Fan et al
 ## Can a common MEMS platform support inductors and variable capacitors?
 The cited MESA self-assembly approach was proposed for both component types. [Fan et al.](https://doi.org/10.1109/MEMSYS.1998.659724).
 
+## What linear photocurrent was demonstrated in a distributed balanced receiver?
+
+Islam et al. reported 33 mA maximum linear DC photocurrent in each branch, equivalent to 66 mA for a single-ended detector in their comparison.
+
+## Does receiver bandwidth change with photocurrent?
+
+In the same experiment, bandwidth remained stable as effective DC photocurrent increased from 1 to 21 mA. These figures refer to the specific device tested, not a general detector limit.
+
+Source: [Islam et al., Journal of Lightwave Technology 20(2), 285–295 (2002)](https://www.ece.ucdavis.edu/~saif/pub/papers/JLT-02.pdf).
+
 [Home](index.html) | [Bibliography](publications.html)
