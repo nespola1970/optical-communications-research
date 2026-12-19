@@ -19,3 +19,31 @@ These four publications include Antonino Nespola as coauthor. Links lead to orig
 ## Related research areas
 
 For lumped erbium-doped amplifier modeling and fault prediction, see [EDFA modeling](edfa.html).
+
+## Additional engineering questions
+
+General technical background; see the research references above for experimental evidence.
+
+### What distinguishes distributed Raman gain from lumped gain?
+Distributed gain changes signal power along the transmission fiber rather than only at discrete amplifier sites.
+
+### Why does pump wavelength selection matter?
+The pump-to-signal frequency separation determines the Raman gain spectrum.
+
+### How does WDM loading affect ISRS?
+Energy transfer depends on channel powers and frequency separations.
+
+### Why optimize launch power jointly across bands?
+Noise, nonlinear interference and Raman power transfer couple performance across wavelengths.
+
+### What is the role of gain equalization?
+It limits accumulated spectral power imbalance across cascaded spans.
+
+### Why validate wideband models experimentally?
+Model errors in attenuation, Raman coefficients and amplifier response can accumulate across bands.
+
+### How does counter-propagating pumping differ from co-propagating pumping?
+Pump direction changes the longitudinal gain profile and noise transfer characteristics.
+
+### Why track channel add/drop events?
+Changes in spectral loading can alter Raman transfer and amplifier operating conditions.
