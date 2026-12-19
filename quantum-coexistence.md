@@ -28,4 +28,4 @@ Visibility characterizes contrast in correlation measurements, whereas CAR descr
 
 No. The experiment focuses on linear leakage through wavelength-selective components. Distributed spontaneous Raman scattering requires separate analysis of fiber length, wavelength allocation, direction and launch power.
 
-[Home](README.md) | [Bibliography](publications.md)
+[Home](index.html) | [Bibliography](publications.html)
