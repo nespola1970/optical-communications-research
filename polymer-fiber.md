@@ -14,4 +14,4 @@ Polymer fiber can simplify installation and coupling, while silica fiber typical
 
 These are introductory explanations; consult original publications for measured performance and experimental details.
 
-[Home](README.md) | [Bibliography](publications.md)
+[Home](index.html) | [Bibliography](publications.html)
