@@ -22,3 +22,31 @@ Comparing measured behavior with model predictions can help identify deviations 
 ## Related research areas
 
 For wideband system design and distributed Raman amplification, see [Multiband transmission](raman-multiband.html). For network-wide telemetry, see [Telemetry and sensing](telemetry-sensing.html).
+
+## Additional engineering questions
+
+General technical background; see the research references above for experimental evidence.
+
+### How does EDFA saturation affect WDM channels?
+Shared inversion couples channel gains to total input loading.
+
+### What is amplified spontaneous emission?
+Spontaneous emission amplified by the active medium contributes optical noise.
+
+### Why characterize noise figure across wavelength?
+Noise performance may vary with wavelength and operating point.
+
+### How does automatic gain control respond to loading changes?
+It adjusts amplifier operation to maintain a gain target, subject to transient and hardware constraints.
+
+### What is the purpose of a gain-flattening filter?
+It compensates wavelength-dependent gain variation over a designed spectral range.
+
+### Why separate training and test operating conditions?
+Independent conditions help assess whether a model generalizes beyond its calibration data.
+
+### How can sensor drift resemble an amplifier fault?
+Measurement bias can produce residuals even when the physical amplifier remains healthy.
+
+### Why report false alarms in fault prediction?
+Operational usefulness depends on both detection performance and unnecessary interventions.
