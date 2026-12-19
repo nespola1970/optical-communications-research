@@ -39,3 +39,31 @@ The excited mode distribution influences modal dispersion and received power. [R
 ## Related research areas
 
 For photodetector device physics, see [Photodetectors and MEMS](photonic-devices.html). For polymer fiber links, see [Polymer optical fibers](polymer-fiber.html).
+
+## Additional engineering questions
+
+General technical background; see the research references above for experimental evidence.
+
+### How does VCSEL bias affect modulation bandwidth?
+Bias changes carrier and photon dynamics as well as heating; optimize it jointly with modulation swing.
+
+### Why measure transmitter frequency response?
+It reveals bandwidth roll-off and resonances that determine equalizer requirements.
+
+### What is the role of extinction ratio in PAM4?
+It affects level separation and optical modulation amplitude, alongside noise and linearity.
+
+### How does receiver noise affect PAM4 sensitivity?
+Noise broadens level distributions and increases threshold-crossing errors.
+
+### Why compare different multimode fiber lengths?
+Length-dependent modal dispersion can distinguish fiber penalties from transceiver limitations.
+
+### How does clipping affect DMT?
+Clipping reduces peak excursions but introduces distortion; the optimum depends on noise and available swing.
+
+### Why report FEC overhead?
+Gross line rate alone does not establish usable throughput.
+
+### How can temperature affect VCSEL links?
+Temperature changes laser efficiency, wavelength and modulation response.
