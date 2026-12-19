@@ -47,3 +47,7 @@ Pump direction changes the longitudinal gain profile and noise transfer characte
 
 ### Why track channel add/drop events?
 Changes in spectral loading can alter Raman transfer and amplifier operating conditions.
+
+## Further research
+
+- [Closed-Form EGN Model with Comprehensive Raman Support](https://arxiv.org/abs/2407.07473) (2024 preprint): experimental comparison of model predictions with measurements on a nine-span C+L Raman-amplified link.
