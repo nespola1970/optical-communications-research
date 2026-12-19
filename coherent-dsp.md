@@ -20,4 +20,4 @@ Blind equalizers estimate channel compensation using properties of the received 
 
 These explanations provide general technical context; consult the original papers for experimental conditions and measured performance.
 
-[Home](README.md) | [Bibliography](publications.md)
+[Home](index.html) | [Bibliography](publications.html)
