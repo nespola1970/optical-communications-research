@@ -1,342 +1,426 @@
 {
-  "description": "Provisional DOI index synchronized with the central bibliography; verify individual publisher metadata before citation.",
+  "description": "Curated discovery index; verification status is per record.",
   "source": "publications.md",
   "records": [
     {
       "title": "Characterizing filter suppression requirements for entanglement distribution in quantum-classical optical systems",
       "year": 2026,
-      "doi": "10.1117/12.3079097",
       "url": "https://doi.org/10.1117/12.3079097",
       "topic": "Quantum communications",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1117/12.3079097"
     },
     {
       "title": "Experimental validation of an analytical model for nonlinear propagation in uncompensated optical links",
       "year": 2011,
-      "doi": "10.1364/OE.19.00B790",
       "url": "https://doi.org/10.1364/OE.19.00B790",
       "topic": "Fiber nonlinearities and longitudinal monitoring",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1364/OE.19.00B790"
     },
     {
       "title": "GN-Model Validation Over Seven Fiber Types in Uncompensated PM-16QAM Nyquist-WDM Links",
       "year": 2014,
-      "doi": "10.1109/LPT.2013.2292330",
       "url": "https://doi.org/10.1109/LPT.2013.2292330",
       "topic": "Fiber nonlinearities and longitudinal monitoring",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/LPT.2013.2292330"
     },
     {
       "title": "Experimental demonstration of fiber nonlinearity mitigation in a WDM multi-subcarrier coherent optical system",
       "year": 2015,
-      "doi": "10.1109/ECOC.2015.7341637",
       "url": "https://doi.org/10.1109/ECOC.2015.7341637",
       "topic": "Fiber nonlinearities and longitudinal monitoring",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/ECOC.2015.7341637"
     },
     {
       "title": "Design strategies and merit of system parameters for uniform uncompensated links supporting Nyquist-WDM transmission",
       "year": 2015,
-      "doi": "10.1109/JLT.2015.2447151",
       "url": "https://doi.org/10.1109/JLT.2015.2447151",
       "topic": "Fiber nonlinearities and longitudinal monitoring",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/JLT.2015.2447151"
     },
     {
       "title": "DSP-based Nonlinear Interference Estimation using Linear Least Squares Longitudinal Power Monitoring",
       "year": 2025,
-      "doi": "10.1109/JLT.2025.3532100",
       "url": "https://doi.org/10.1109/JLT.2025.3532100",
       "topic": "Fiber nonlinearities and longitudinal monitoring",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/JLT.2025.3532100"
     },
     {
       "title": "DSP-Based Nonlinear SNR Estimation via Longitudinal Power Monitoring in Commercial Coherent Receivers",
       "year": 2025,
-      "doi": "10.1109/icton67126.2025.11125018",
       "url": "https://doi.org/10.1109/icton67126.2025.11125018",
       "topic": "Fiber nonlinearities and longitudinal monitoring",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/icton67126.2025.11125018"
     },
     {
       "title": "Enhancing Optical Link Performance with Per-Span Nonlinear SNR Estimation Enabled by Longitudinal Power Monitoring",
       "year": 2025,
-      "doi": "10.1109/ICCC68654.2025.11437588",
       "url": "https://doi.org/10.1109/ICCC68654.2025.11437588",
       "topic": "Fiber nonlinearities and longitudinal monitoring",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/ICCC68654.2025.11437588"
     },
     {
       "title": "Experimental Demonstration of Longitudinal Power Monitoring over a Mixed Fiber Link",
       "year": 2025,
-      "doi": "10.1109/LPT.2025.3590274",
       "url": "https://doi.org/10.1109/LPT.2025.3590274",
       "topic": "Fiber nonlinearities and longitudinal monitoring",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/LPT.2025.3590274"
     },
     {
       "title": "Implementation Penalties for Nonlinear Interference Estimation with Linear Least Squares Longitudinal Power Monitoring",
       "year": 2025,
-      "doi": "10.1364/OFC.2025.W3E.5",
       "url": "https://doi.org/10.1364/OFC.2025.W3E.5",
       "topic": "Fiber nonlinearities and longitudinal monitoring",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1364/OFC.2025.W3E.5"
     },
     {
       "title": "LPM-based NLI Estimation over Heterogeneous Links: Analysis and Comparison",
       "year": 2026,
-      "doi": "10.1109/jlt.2026.3662004",
       "url": "https://doi.org/10.1109/jlt.2026.3662004",
       "topic": "Fiber nonlinearities and longitudinal monitoring",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/jlt.2026.3662004"
     },
     {
       "title": "Fully blind linear and nonlinear equalization for 100G PM-64QAM optical systems",
       "year": 2015,
-      "doi": "10.1109/JLT.2014.2386653",
       "url": "https://doi.org/10.1109/JLT.2014.2386653",
       "topic": "Coherent DSP",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/JLT.2014.2386653"
     },
     {
       "title": "ML-Aided Transponder-Native SOP Sensing for Proactive Restoration in Live Metro Data Center Xchange",
       "year": 2026,
-      "doi": "10.1364/eceoc.2026.tu2_ex13",
       "url": "https://doi.org/10.1364/eceoc.2026.tu2_ex13",
       "topic": "Optical networking and telemetry",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1364/eceoc.2026.tu2_ex13"
     },
     {
       "title": "Intent-Driven Slicing Across Federated Compute and Optical Transport Networks",
       "year": 2026,
-      "doi": "10.1364/ofc.2026.m3z.6",
       "url": "https://doi.org/10.1364/ofc.2026.m3z.6",
       "topic": "Optical networking and telemetry",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1364/ofc.2026.m3z.6"
     },
     {
       "title": "AI-driven converged metro-access optical network-as-a-service with point-to-multipoint coherent optics for 6G X-Hauling",
       "year": 2026,
-      "doi": "10.1016/j.comnet.2026.112338",
       "url": "https://doi.org/10.1016/j.comnet.2026.112338",
       "topic": "Optical networking and telemetry",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1016/j.comnet.2026.112338"
     },
     {
       "title": "Benefits of Selective Hollow-Core Fiber Deployment for 6G X-Haul in Converged Metro-Access Networks",
       "year": 2026,
-      "doi": "10.23919/ondm68511.2026.11618872",
       "url": "https://doi.org/10.23919/ondm68511.2026.11618872",
       "topic": "Optical networking and telemetry",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.23919/ondm68511.2026.11618872"
     },
     {
       "title": "Enabling Real-Time Optical Networks as Distributed Sensors via Open-Source Telemetry Architecture",
       "year": 2026,
-      "doi": "10.1364/JOCN.587846",
       "url": "https://doi.org/10.1364/JOCN.587846",
       "topic": "Optical networking and telemetry",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1364/JOCN.587846"
     },
     {
       "title": "Control and Telemetry in Optical Multiplex Section Enhanced by OpenConfig Model",
       "year": 2025,
-      "doi": "10.1109/icton67126.2025.11125126",
       "url": "https://doi.org/10.1109/icton67126.2025.11125126",
       "topic": "Optical networking and telemetry",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/icton67126.2025.11125126"
     },
     {
       "title": "Dynamic Service Provisioning and Control Relying on Time-Varying Telemetry-Driven QoT Digital-Twin",
       "year": 2025,
-      "doi": "10.23919/ondm65745.2025.11029362",
       "url": "https://doi.org/10.23919/ondm65745.2025.11029362",
       "topic": "Optical networking and telemetry",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.23919/ondm65745.2025.11029362"
     },
     {
       "title": "Proactive Sensing of Environmental Events Through Optical Data Networks: a Path to Intelligent Resilience",
       "year": 2025,
-      "doi": "10.1109/ecoc66593.2025.11263064",
       "url": "https://doi.org/10.1109/ecoc66593.2025.11263064",
       "topic": "Optical networking and telemetry",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/ecoc66593.2025.11263064"
     },
     {
       "title": "Failure Prediction in Optical Transport Networks Through the Integration of Digital Twins and Deep Learning",
       "year": 2026,
-      "doi": "10.1109/JLT.2026.3655186",
       "url": "https://doi.org/10.1109/JLT.2026.3655186",
       "topic": "Digital twins and fault prediction",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/JLT.2026.3655186"
     },
     {
       "title": "Machine Learning–Based Detection and Classification of Overlapping Fiber Anomalies",
       "year": 2026,
-      "doi": "10.1109/LPT.2026.3678082",
       "url": "https://doi.org/10.1109/LPT.2026.3678082",
       "topic": "Digital twins and fault prediction",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/LPT.2026.3678082"
     },
     {
       "title": "Reinforcement Learning to Enhance Digital Twin Based EDFA Fault Prediction in Optical Networks",
       "year": 2026,
-      "doi": "10.1109/lpt.2026.3681516",
       "url": "https://doi.org/10.1109/lpt.2026.3681516",
       "topic": "Digital twins and fault prediction",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/lpt.2026.3681516"
     },
     {
       "title": "Challenges and Solutions for High-Speed Intra-Datacenter Connections Based on VCSEL-MMF Links",
       "year": 2025,
-      "doi": "10.1109/optima67660.2025.11380308",
       "url": "https://doi.org/10.1109/optima67660.2025.11380308",
       "topic": "Datacenter optical interconnects",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/optima67660.2025.11380308"
     },
     {
       "title": "DMT vs PAM: an Experimental Comparison over VCSEL-MMF Links for Intra-Datacenter Connections",
       "year": 2025,
-      "doi": "10.1109/ECOC66593.2025.11263289",
       "url": "https://doi.org/10.1109/ECOC66593.2025.11263289",
       "topic": "Datacenter optical interconnects",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/ECOC66593.2025.11263289"
     },
     {
       "title": "Performance analysis of 200G transceivers for next-generation intra-datacenter VCSEL-MMF links",
       "year": 2025,
-      "doi": "10.1364/oe.565296",
       "url": "https://doi.org/10.1364/oe.565296",
       "topic": "Datacenter optical interconnects",
+      "verification": "publisher or PubMed metadata checked",
+      "doi": "10.1364/oe.565296",
+      "authors": "A. M. Rosa Brusin; F. Aquilino; A. Nespola; F. Forghieri; A. Carena",
+      "venue": "Optics Express",
+      "volume": "33",
+      "issue": "16",
+      "pages": "33398–33408",
+      "type": "article"
+    },
+    {
+      "title": "Closed-Form EGN Model with Comprehensive Raman Support",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2407.07473",
+      "topic": "Raman amplification and multiband transmission",
+      "verification": "pending individual publisher verification"
+    },
+    {
+      "title": "Autonomous Raman Amplifiers in Multi-Band Software-Defined Optical Transport Networks",
+      "year": 2021,
+      "url": "https://doi.org/10.1364/JOCN.424025",
+      "topic": "Raman amplification and multiband transmission",
+      "verification": "publisher or PubMed metadata checked",
+      "doi": "10.1364/JOCN.424025",
+      "authors": "Giacomo Borraccini; Stefano Straullu; Andrea D’Amico; Antonino Nespola; Stefano Piciaccia; Alberto Tanzi; Gabriele Galimberti; Vittorio Curri",
+      "venue": "Journal of Optical Communications and Networking",
+      "volume": "13",
+      "issue": "10",
+      "pages": "E53–E62",
+      "type": "article"
+    },
+    {
+      "title": "Autonomous Raman Amplifiers using Standard Integrated Network Equipment",
+      "year": 2021,
+      "url": "https://hdl.handle.net/11583/2917272",
+      "topic": "Raman amplification and multiband transmission",
       "verification": "pending individual publisher verification"
     },
     {
       "title": "ML-Based Spectral Power Profiles Prediction in Presence of ISRS for Ultra-Wideband Transmission",
       "year": 2024,
-      "doi": "10.1109/JLT.2023.3301897",
       "url": "https://doi.org/10.1109/JLT.2023.3301897",
       "topic": "Raman amplification and multiband transmission",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/JLT.2023.3301897"
     },
     {
       "title": "Experimental Demonstration of Partially Disaggregated Optical Network Control Using the Physical Layer Digital Twin",
       "year": 2023,
-      "doi": "10.1109/tnsm.2023.3288823",
       "url": "https://doi.org/10.1109/tnsm.2023.3288823",
       "topic": "Raman amplification and multiband transmission",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/tnsm.2023.3288823"
     },
     {
       "title": "Experimental validation of the EGN-model in uncompensated optical links",
       "year": 2015,
-      "doi": "10.1364/OFC.2015.Th4D.2",
       "url": "https://doi.org/10.1364/OFC.2015.Th4D.2",
       "topic": "Additional coherent transmission and DSP",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1364/OFC.2015.Th4D.2"
     },
     {
       "title": "Field Trial of SDN-Controlled Probabilistic Constellation Shaping Supporting Multiple Rates Over a Coupled-Core Multi-Core Fiber",
       "year": 2023,
-      "doi": "10.1109/JLT.2023.3265277",
       "url": "https://doi.org/10.1109/JLT.2023.3265277",
       "topic": "Additional coherent transmission and DSP",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/JLT.2023.3265277"
     },
     {
       "title": "Joint Carrier-Phase Estimation for Digital Subcarrier Multiplexing Systems With Symbol-Rate Optimization",
       "year": 2021,
-      "doi": "10.1109/jlt.2021.3104523",
       "url": "https://doi.org/10.1109/jlt.2021.3104523",
       "topic": "Additional coherent transmission and DSP",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/jlt.2021.3104523"
     },
     {
       "title": "Adaptive Stokes-Based Polarization Demultiplexing for Long-Haul Multi-Subcarrier Systems",
       "year": 2019,
-      "doi": "10.1109/LPT.2019.2906858",
       "url": "https://doi.org/10.1109/LPT.2019.2906858",
       "topic": "Additional coherent transmission and DSP",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/LPT.2019.2906858"
     },
     {
       "title": "A New Physical Layer Capable of Record Gigabit Transmission Over 1 mm Step Index Polymer Optical Fiber",
       "year": 2010,
-      "doi": "10.1109/JLT.2010.2072491",
       "url": "https://doi.org/10.1109/JLT.2010.2072491",
       "topic": "Polymer optical fibers",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/JLT.2010.2072491"
     },
     {
       "title": "High-Speed Communications Over Polymer Optical Fibers for In-Building Cabling and Home Networking",
       "year": 2010,
-      "doi": "10.1109/JPHOT.2010.2048202",
       "url": "https://doi.org/10.1109/JPHOT.2010.2048202",
+      "topic": "Polymer optical fibers",
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/JPHOT.2010.2048202"
+    },
+    {
+      "title": "Demonstration of an Extended Reach (425m) Ethernet System over Large Core Polymer Optical Fibers for Access/Edge Networks",
+      "year": 2006,
+      "url": "https://opg.optica.org/abstract.cfm?uri=NFOEC-2006-JThB77",
       "topic": "Polymer optical fibers",
       "verification": "pending individual publisher verification"
     },
     {
       "title": "A Media Converter Prototype for 10-Mb/s Ethernet Transmission Over 425 m of Large-Core Step-Index Polymer Optical Fiber",
       "year": 2006,
-      "doi": "10.1109/JLT.2006.884566",
       "url": "https://doi.org/10.1109/JLT.2006.884566",
+      "topic": "Polymer optical fibers",
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/JLT.2006.884566"
+    },
+    {
+      "title": "Equalization Techniques for 100Mb/s Data Rates on SI-POF for Optical Short Reach Applications",
+      "year": 2007,
+      "url": "https://opg.optica.org/abstract.cfm?uri=ofc-2007-OMR1",
       "topic": "Polymer optical fibers",
       "verification": "pending individual publisher verification"
     },
     {
       "title": "Enabling Per-Subcarrier Telemetry in DSCM-Based Transceivers within Disaggregated SDN Architectures",
       "year": 2026,
-      "doi": "10.1109/icton71309.2026.11704896",
       "url": "https://doi.org/10.1109/icton71309.2026.11704896",
+      "topic": "Additional institutional records",
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/icton71309.2026.11704896"
+    },
+    {
+      "title": "Experimentally Characterized Digital Twin for Machine Learning Based EDFA Failure Prognostics",
+      "year": 2026,
+      "url": "https://hdl.handle.net/11583/3009737",
       "topic": "Additional institutional records",
       "verification": "pending individual publisher verification"
     },
     {
       "title": "Universal MEMS platforms for passive RF components: suspended inductors and variable capacitors",
       "year": 1998,
-      "doi": "10.1109/MEMSYS.1998.659724",
       "url": "https://doi.org/10.1109/MEMSYS.1998.659724",
       "topic": "Photodetectors and MEMS",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/MEMSYS.1998.659724"
     },
     {
       "title": "Failure analysis of travelling wave MSM distributed photodetectors",
       "year": 1998,
-      "doi": "10.1109/IEDM.1998.746445",
       "url": "https://doi.org/10.1109/IEDM.1998.746445",
       "topic": "Photodetectors and MEMS",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/IEDM.1998.746445"
     },
     {
       "title": "Analysis of failure mechanisms in velocity-matched distributed photodetectors",
       "year": 1999,
-      "doi": "10.1049/ip-opt:19990457",
       "url": "https://doi.org/10.1049/ip-opt:19990457",
       "topic": "Photodetectors and MEMS",
+      "verification": "pending individual publisher verification",
+      "doi": "10.1049/ip-opt:19990457"
+    },
+    {
+      "title": "Distributed Balanced Photodetectors for High-Performance RF Photonic Links",
+      "year": 1999,
+      "url": "https://citeseerx.ist.psu.edu/document?doi=f2862a1fc5655c48ea5716b7adf19855815a1de8&repid=rep1&type=pdf",
+      "topic": "Photodetectors and MEMS",
+      "verification": "pending individual publisher verification"
+    },
+    {
+      "title": "High Power and Highly Linear Monolithically Integrated Distributed Balanced Photodetectors",
+      "year": 2002,
+      "url": "https://www.ece.ucdavis.edu/~saif/pub/papers/JLT-02.pdf",
+      "topic": "Photodetectors and MEMS",
+      "verification": "pending individual publisher verification"
+    },
+    {
+      "title": "Record PM-16QAM and PM-QPSK transmission distance (125 and 340 km) over hollow-core-fiber",
+      "year": 2019,
+      "url": "https://hdl.handle.net/11583/2948098",
+      "topic": "Hollow-core fiber transmission",
       "verification": "pending individual publisher verification"
     },
     {
       "title": "Transmission of 61 C-band Channels with L-band Interferers over Record 618km of Hollow-Core-Fiber",
       "year": 2020,
-      "doi": "10.1364/OFC.2020.Th4B.5",
       "url": "https://doi.org/10.1364/OFC.2020.Th4B.5",
       "topic": "Hollow-core fiber transmission",
-      "verification": "pending individual publisher verification"
+      "verification": "publisher or PubMed metadata checked",
+      "doi": "10.1364/OFC.2020.Th4B.5",
+      "authors": "A. Nespola; S. Straullu; T. D. Bradley; K. Harrington; H. Sakr; G. T. Jasion; E. N. Fokoua; Y. Jung; Y. Chen; J. R. Hayes; F. Forghieri; D. J. Richardson; F. Poletti; G. Bosco; P. Poggiolini",
+      "venue": "Optical Fiber Communication Conference",
+      "pages": "Th4B.5",
+      "type": "inproceedings"
     },
     {
       "title": "Transmission of 61 C-Band Channels Over Record Distance of Hollow-Core-Fiber With L-Band Interferers",
       "year": 2021,
-      "doi": "10.1109/JLT.2020.3047670",
       "url": "https://doi.org/10.1109/JLT.2020.3047670",
       "topic": "Hollow-core fiber transmission",
-      "verification": "pending individual publisher verification"
+      "verification": "pending individual publisher verification",
+      "doi": "10.1109/JLT.2020.3047670"
     },
     {
       "title": "Ultra-Long-Haul WDM Transmission in a Reduced Inter-Modal Interference NANF Hollow-Core Fiber",
       "year": 2021,
-      "doi": "10.1364/OFC.2021.F3B.5",
       "url": "https://doi.org/10.1364/OFC.2021.F3B.5",
       "topic": "Hollow-core fiber transmission",
-      "verification": "pending individual publisher verification"
+      "verification": "publisher or PubMed metadata checked",
+      "doi": "10.1364/OFC.2021.F3B.5",
+      "authors": "A. Nespola; S. R. Sandoghchi; L. Hooper; M. Alonso; T. D. Bradley; H. Sakr; G. T. Jasion; E. N. Fokoua; S. Straullu; F. Garrisi; G. Bosco; A. Carena; A. M. R. Brusin; Y. Chen; J. R. Hayes; F. Forghieri; D. J. Richardson; F. Poletti; P. Poggiolini",
+      "venue": "Optical Fiber Communication Conference",
+      "pages": "F3B.5",
+      "type": "inproceedings"
     }
   ]
 }
