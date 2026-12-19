@@ -49,7 +49,9 @@ Initial DOI-linked bibliography of works coauthored by Antonino Nespola. This is
 
 ## Raman amplification and multiband transmission
 
-- Borraccini et al. (2021). [Autonomous Raman Amplifiers in Multi-Band Software-Defined Optical Transport Networks](https://hdl.handle.net/11583/2904474).
+- Jiang et al. (2024). [Closed-Form EGN Model with Comprehensive Raman Support](https://arxiv.org/abs/2407.07473). Preprint; journal version not yet checked.
+
+- Borraccini et al. (2021). [Autonomous Raman Amplifiers in Multi-Band Software-Defined Optical Transport Networks](https://doi.org/10.1364/JOCN.424025). [Institutional copy](https://hdl.handle.net/11583/2904474).
 - Borraccini et al. (2021). [Autonomous Raman Amplifiers using Standard Integrated Network Equipment](https://hdl.handle.net/11583/2917272).
 - Rosa Brusin et al. (2024). [ML-Based Spectral Power Profiles Prediction in Presence of ISRS for Ultra-Wideband Transmission](https://doi.org/10.1109/JLT.2023.3301897).
 - Borraccini et al. (2023). [Experimental Demonstration of Partially Disaggregated Optical Network Control Using the Physical Layer Digital Twin](https://doi.org/10.1109/tnsm.2023.3288823).
