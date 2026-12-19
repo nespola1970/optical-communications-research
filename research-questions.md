@@ -28,4 +28,4 @@ Telemetry provides observations that can support performance monitoring, anomaly
 ### How do PAM and DMT compare for VCSEL-MMF links?
 PAM and DMT involve different equalization, bandwidth utilization and implementation trade-offs. See [experimental comparison](https://doi.org/10.1109/ECOC66593.2025.11263289).
 
-[Return to bibliography](publications.md)
+[Return to bibliography](publications.html)
