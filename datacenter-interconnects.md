@@ -67,3 +67,7 @@ Gross line rate alone does not establish usable throughput.
 
 ### How can temperature affect VCSEL links?
 Temperature changes laser efficiency, wavelength and modulation response.
+
+## Published 200G study
+
+The [2025 Optics Express study](https://doi.org/10.1364/OE.565296) evaluated modulation and equalization requirements across a set of OM3 and OM4 fibers. Under its study conditions, the reported reach across SWDM wavelengths was 20 m for OM3 and 30 m for OM4; these are not universal deployment limits.
