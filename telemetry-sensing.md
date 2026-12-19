@@ -34,3 +34,31 @@ No. End-to-end observables may integrate perturbations along a path, whereas dis
 These explanations provide general engineering context. Consult the original papers for demonstrated capabilities and experimental results.
 
 [Home](index.html) | [Bibliography](publications.html) | [Longitudinal power monitoring](optical-monitoring.html)
+
+## Additional engineering questions
+
+General technical background; see the research references above for experimental evidence.
+
+### Why synchronize telemetry timestamps?
+Temporal alignment supports correlation of measurements from different devices.
+
+### How does sampling rate affect event detection?
+Sampling and filtering limit the temporal features that can be resolved.
+
+### What is state-of-polarization sensing?
+Changes in received polarization can indicate perturbations of the optical path.
+
+### Why establish a normal-operation baseline?
+A baseline helps distinguish unusual observations from routine variability.
+
+### How can network topology help interpret sensing events?
+Shared routes and correlated observations can constrain possible event locations.
+
+### Why distinguish detection from localization?
+Recognizing an event does not establish where along the fiber it occurred.
+
+### What role do open data models play in telemetry?
+They provide common representations for configuration and operational measurements.
+
+### How should proactive restoration be evaluated?
+Assess detection delay, false alarms, service impact and restoration success under representative conditions.
