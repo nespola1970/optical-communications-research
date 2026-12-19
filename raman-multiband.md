@@ -14,7 +14,7 @@ A physical-layer model can support evaluation of candidate configurations before
 
 These four publications include Antonino Nespola as coauthor. Links lead to original bibliographic records. The explanations are introductory and do not claim quantitative results beyond the cited studies.
 
-[Research homepage](README.md) | [Selected publications](publications.md)
+[Research homepage](index.html) | [Selected publications](publications.html)
 
 ## Related research areas
 
