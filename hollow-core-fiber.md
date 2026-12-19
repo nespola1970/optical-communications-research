@@ -18,3 +18,31 @@
 These are historical experimental results using recirculating-loop transmission where applicable, not claims of current world records or installed cable reach.
 
 [Home](index.html) | [Bibliography](publications.html)
+
+## Additional engineering questions
+
+General technical background; see the research references above for experimental evidence.
+
+### Why can hollow-core fiber reduce propagation latency?
+A larger fraction of optical energy travels in air rather than silica, reducing group delay.
+
+### What is intermodal interference in hollow-core fiber?
+Coupling to other modes can create delayed replicas and distort the received signal.
+
+### Why characterize splice and connector losses?
+Interface losses can offset propagation advantages in a deployed link.
+
+### How does reduced glass overlap affect nonlinear propagation?
+It can reduce silica-mediated nonlinear interactions, although other impairments remain.
+
+### Why use recirculating loops in transmission experiments?
+They emulate repeated propagation through a finite fiber span; loop results are not identical to installed cable reach.
+
+### How does GMI help assess coherent transmission?
+Generalized mutual information estimates achievable information rates under specified receiver assumptions.
+
+### Why test WDM loading rather than only a single channel?
+Multi-channel loading exposes spectral interactions and system-wide performance variation.
+
+### What determines the benefit of selective hollow-core deployment?
+Latency requirements, route length, interfaces, amplification and deployment costs all matter.
