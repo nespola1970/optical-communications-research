@@ -25,6 +25,8 @@ Initial DOI-linked bibliography of works coauthored by Antonino Nespola. This is
 
 ## Optical networking and telemetry
 
+- Ambrosone et al. (2026). [Open-Source Telemetry Plane for Integrating Optical Sensing with Network Orchestration: ML-Aided Alerts for Proactive Restoration](https://doi.org/10.1364/OFC.2026.M3Z.2).
+
 - Ambrosone et al. (2026). [ML-Aided Transponder-Native SOP Sensing for Proactive Restoration in Live Metro Data Center Xchange](https://doi.org/10.1364/eceoc.2026.tu2_ex13). Institutional metadata; DOI resolution not independently checked.
 - Kretsis et al. (2026). [Intent-Driven Slicing Across Federated Compute and Optical Transport Networks](https://doi.org/10.1364/ofc.2026.m3z.6).
 
@@ -42,6 +44,8 @@ Initial DOI-linked bibliography of works coauthored by Antonino Nespola. This is
 - Mohamed et al. (2026). [Reinforcement Learning to Enhance Digital Twin Based EDFA Fault Prediction in Optical Networks](https://doi.org/10.1109/lpt.2026.3681516).
 
 ## Datacenter optical interconnects
+
+- Rosa Brusin et al. (2026). [High-Speed Intra-Datacenter Connections Based on VCSEL-MMF Links: Advances and Solutions](https://doi.org/10.1364/SPPCOM.2026.SpTu1H.2).
 
 - Rosa Brusin et al. (2025). [Challenges and Solutions for High-Speed Intra-Datacenter Connections Based on VCSEL-MMF Links](https://doi.org/10.1109/optima67660.2025.11380308).
 - Rosa Brusin et al. (2025). [DMT vs PAM: an Experimental Comparison over VCSEL-MMF Links for Intra-Datacenter Connections](https://doi.org/10.1109/ECOC66593.2025.11263289).
@@ -80,7 +84,7 @@ The following titles and coauthorship are listed in the [institutional archive](
 - Pilori et al. (2026). Accuracy of LPM-based NLI Estimation over a Heterogeneous Link.
 - Schips et al. (2026). [Enabling Per-Subcarrier Telemetry in DSCM-Based Transceivers within Disaggregated SDN Architectures](https://doi.org/10.1109/icton71309.2026.11704896). [Institutional record](https://hdl.handle.net/11583/3016550).
 - Mohamed et al. (2026). [Experimentally Characterized Digital Twin for Machine Learning Based EDFA Failure Prognostics](https://hdl.handle.net/11583/3009737).
-- Rosa Brusin et al. (2026). High-Speed Intra-Datacenter Connections Based on VCSEL-MMF Links: Advances and Solutions.
+
 - Schips et al. (2026). Model Validation of DSCM Transceivers from B2B Characterization for Disaggregated Optical Networks.
 - Clivati et al. (2026). Seismic monitoring and cable supervision on optical data networks: requirements, challenges, and results.
 
