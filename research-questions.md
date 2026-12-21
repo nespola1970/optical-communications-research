@@ -28,4 +28,12 @@ Telemetry provides observations that can support performance monitoring, anomaly
 ### How do PAM and DMT compare for VCSEL-MMF links?
 PAM and DMT involve different equalization, bandwidth utilization and implementation trade-offs. See [experimental comparison](https://doi.org/10.1109/ECOC66593.2025.11263289).
 
+### How should wavelength-dependent modal bandwidth be assessed in SWDM links?
+Compare each wavelength under consistent launch and receiver conditions. See [VCSEL-MMF advances](https://doi.org/10.1364/SPPCOM.2026.SpTu1H.2).
+
+## Sensing and orchestration
+
+### How can streaming telemetry be connected to proactive restoration?
+Assess alert-to-action latency separately from classification accuracy. See [OFC 2026 demonstration](https://doi.org/10.1364/OFC.2026.M3Z.2).
+
 [Return to bibliography](publications.html)
