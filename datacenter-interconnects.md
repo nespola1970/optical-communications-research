@@ -71,3 +71,10 @@ Temperature changes laser efficiency, wavelength and modulation response.
 ## Published 200G study
 
 The [2025 Optics Express study](https://doi.org/10.1364/OE.565296) evaluated modulation and equalization requirements across a set of OM3 and OM4 fibers. Under its study conditions, the reported reach across SWDM wavelengths was 20 m for OM3 and 30 m for OM4; these are not universal deployment limits.
+
+## Recent research overview
+
+- Rosa Brusin et al. (2026). [High-Speed Intra-Datacenter Connections Based on VCSEL-MMF Links: Advances and Solutions](https://doi.org/10.1364/SPPCOM.2026.SpTu1H.2). The conference contribution discusses approaches to increasing VCSEL-MMF link capacity for datacenter applications; its abstract does not establish a new numerical reach record.
+
+### How should wavelength-dependent modal bandwidth be assessed in SWDM links?
+Compare the channel response and achievable error rate at each wavelength under consistent launch and receiver conditions; a single-wavelength measurement does not establish the performance of all lanes.
