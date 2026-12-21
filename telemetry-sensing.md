@@ -2,6 +2,8 @@
 
 ## Publications
 
+- Ambrosone et al. (2026). [Open-Source Telemetry Plane for Integrating Optical Sensing with Network Orchestration: ML-Aided Alerts for Proactive Restoration](https://doi.org/10.1364/OFC.2026.M3Z.2).
+
 - Ambrosone et al. (2026). [ML-Aided Transponder-Native SOP Sensing for Proactive Restoration in Live Metro Data Center Xchange](https://doi.org/10.1364/eceoc.2026.tu2_ex13) (institutional metadata; DOI resolution pending).
 
 - Ambrosone et al. (2026). [Enabling Real-Time Optical Networks as Distributed Sensors via Open-Source Telemetry Architecture](https://doi.org/10.1364/JOCN.587846).
@@ -62,3 +64,6 @@ They provide common representations for configuration and operational measuremen
 
 ### How should proactive restoration be evaluated?
 Assess detection delay, false alarms, service impact and restoration success under representative conditions.
+
+### How can streaming telemetry be connected to proactive restoration?
+The [OFC 2026 demonstration](https://doi.org/10.1364/OFC.2026.M3Z.2) combines polarization sensing, streamed measurements and machine-learning alerts with network orchestration. Evaluate the alert-to-action latency separately from classifier accuracy.
