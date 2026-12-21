@@ -421,6 +421,46 @@
       "venue": "Optical Fiber Communication Conference",
       "pages": "F3B.5",
       "type": "inproceedings"
+    },
+    {
+      "title": "High-Speed Intra-Datacenter Connections Based on VCSEL-MMF Links: Advances and Solutions",
+      "year": 2026,
+      "url": "https://doi.org/10.1364/SPPCOM.2026.SpTu1H.2",
+      "topic": "Datacenter optical interconnects",
+      "verification": "publisher metadata and abstract checked",
+      "doi": "10.1364/SPPCOM.2026.SpTu1H.2",
+      "authors": [
+        "Ann Margareth Rosa Brusin",
+        "Dario Pilori",
+        "Francesco Aquilino",
+        "Antonino Nespola",
+        "Fabrizio Forghieri",
+        "Andrea Carena"
+      ],
+      "venue": "Signal Processing in Photonic Communications",
+      "pages": "SpTu1H.2",
+      "source": "https://opg.optica.org/abstract.cfm?uri=SPPCom-2026-SpTu1H.2"
+    },
+    {
+      "title": "Open-Source Telemetry Plane for Integrating Optical Sensing with Network Orchestration: ML-Aided Alerts for Proactive Restoration",
+      "year": 2026,
+      "url": "https://doi.org/10.1364/OFC.2026.M3Z.2",
+      "topic": "Optical networking and telemetry",
+      "verification": "publisher metadata and abstract checked",
+      "doi": "10.1364/OFC.2026.M3Z.2",
+      "authors": [
+        "Renato Ambrosone",
+        "Gulmina Malik",
+        "Riccardo Schips",
+        "Stefano Straullu",
+        "Francesco Aquilino",
+        "Antonino Nespola",
+        "Emanuele Virgillito",
+        "Vittorio Curri"
+      ],
+      "venue": "Optical Fiber Communication Conference",
+      "pages": "M3Z.2",
+      "source": "https://opg.optica.org/abstract.cfm?uri=OFC-2026-M3Z.2"
     }
   ]
 }
