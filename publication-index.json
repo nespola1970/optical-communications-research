@@ -461,6 +461,57 @@
       "venue": "Optical Fiber Communication Conference",
       "pages": "M3Z.2",
       "source": "https://opg.optica.org/abstract.cfm?uri=OFC-2026-M3Z.2"
+    },
+    {
+      "title": "Nonlinear Noise Estimation using Linear Least Squares-based Longitudinal Power Monitoring",
+      "year": 2024,
+      "url": "https://hdl.handle.net/11583/2990823",
+      "topic": "Fiber nonlinearities and longitudinal monitoring",
+      "verification": "verified institutional author manuscript; DOI not confirmed",
+      "authors": [
+        "Lorenzo Andrenacci",
+        "Gabriella Bosco",
+        "Yanchao Jiang",
+        "Antonino Nespola",
+        "Stefano Straullu",
+        "Stefano Piciaccia",
+        "Dario Pilori"
+      ],
+      "venue": "ECOC 2024"
+    },
+    {
+      "title": "Experimental Demonstration of Linear Least Squares-based Longitudinal Power Monitoring over a Raman-amplified C+L Link",
+      "year": 2024,
+      "url": "https://hdl.handle.net/11583/2990824",
+      "topic": "Fiber nonlinearities and longitudinal monitoring",
+      "verification": "verified institutional author manuscript; DOI not confirmed",
+      "authors": [
+        "Lorenzo Andrenacci",
+        "Stefano Straullu",
+        "Antonino Nespola",
+        "Gabriella Bosco",
+        "Pierluigi Poggiolini",
+        "Stefano Piciaccia",
+        "Dario Pilori"
+      ],
+      "venue": "ECOC 2024"
+    },
+    {
+      "title": "Accuracy of LPM-based NLI Estimation over a Heterogeneous Link",
+      "year": 2026,
+      "url": "https://doi.org/10.1364/OFC.2026.W2A.49",
+      "topic": "Fiber nonlinearities and longitudinal monitoring",
+      "verification": "verified Optica publisher",
+      "authors": [
+        "Dario Pilori",
+        "Stefano Straullu",
+        "Antonino Nespola",
+        "Lorenzo Andrenacci",
+        "Stefano Piciaccia",
+        "Gabriella Bosco"
+      ],
+      "venue": "OFC 2026",
+      "doi": "10.1364/OFC.2026.W2A.49"
     }
   ]
 }
