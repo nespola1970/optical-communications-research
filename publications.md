@@ -25,6 +25,8 @@ Initial DOI-linked bibliography of works coauthored by Antonino Nespola. This is
 
 ## Coherent DSP
 
+- Riccardo Schips; Stefano Straullu; Renato Ambrosone; Francesco Aquilino; Antonino Nespola; Antonio Napoli; Vittorio Curri (2026). [Model Validation of DSCM Transceivers from B2B Characterization for Disaggregated Optical Networks](https://doi.org/10.1109/LPT.2026.3727886). IEEE Photonics Technology Letters 38(22), 1845–1848. [Institutional record](https://hdl.handle.net/11583/3014931).
+
 - Guiomar et al. (2015). [Fully blind linear and nonlinear equalization for 100G PM-64QAM optical systems](https://doi.org/10.1109/JLT.2014.2386653).
 
 ## Optical networking and telemetry
@@ -88,7 +90,6 @@ The following titles and coauthorship are listed in the [institutional archive](
 - Schips et al. (2026). [Enabling Per-Subcarrier Telemetry in DSCM-Based Transceivers within Disaggregated SDN Architectures](https://doi.org/10.1109/icton71309.2026.11704896). [Institutional record](https://hdl.handle.net/11583/3016550).
 - Mohamed et al. (2026). [Experimentally Characterized Digital Twin for Machine Learning Based EDFA Failure Prognostics](https://hdl.handle.net/11583/3009737).
 
-- Schips et al. (2026). Model Validation of DSCM Transceivers from B2B Characterization for Disaggregated Optical Networks.
 - Clivati et al. (2026). Seismic monitoring and cable supervision on optical data networks: requirements, challenges, and results.
 
 ## Photodetectors and MEMS
