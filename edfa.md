@@ -1,6 +1,15 @@
 # EDFA modeling, digital twins and fault prediction
 
-## Research references
+## Publications
+
+- Cheruvakkadu Mohamed et al. (2026). [Failure Prediction in Optical Transport Networks Through the Integration of Digital Twins and Deep Learning](https://doi.org/10.1109/JLT.2026.3655186).
+- Mohamed et al. (2026). [Reinforcement Learning to Enhance Digital Twin Based EDFA Fault Prediction in Optical Networks](https://doi.org/10.1109/lpt.2026.3681516).
+- Mohamed et al. (2026). [Experimentally Characterized Digital Twin for Machine Learning Based EDFA Failure Prognostics](https://hdl.handle.net/11583/3009737).
+- Curri, V.; Nespola, A.; Tenenbaum, S. (2004). Optimization of hybrid fiber amplifiers on dispersion managed links. (bibliographic verification pending).
+
+See the [central bibliography](publications.html) for source and verification context.
+
+## Reference notes
 
 - [Failure Prediction in Optical Transport Networks Through the Integration of Digital Twins and Deep Learning](https://doi.org/10.1109/JLT.2026.3655186).
 - [Reinforcement Learning to Enhance Digital Twin Based EDFA Fault Prediction in Optical Networks](https://doi.org/10.1109/lpt.2026.3681516).
