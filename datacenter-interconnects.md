@@ -2,6 +2,15 @@
 
 General engineering background with related research references. Numerical examples are calculations, not claims of measured paper results.
 
+## Publications
+
+- Rosa Brusin et al. (2026). [High-Speed Intra-Datacenter Connections Based on VCSEL-MMF Links: Advances and Solutions](https://doi.org/10.1364/SPPCOM.2026.SpTu1H.2).
+- Rosa Brusin et al. (2025). [Challenges and Solutions for High-Speed Intra-Datacenter Connections Based on VCSEL-MMF Links](https://doi.org/10.1109/optima67660.2025.11380308).
+- Rosa Brusin et al. (2025). [DMT vs PAM: an Experimental Comparison over VCSEL-MMF Links for Intra-Datacenter Connections](https://doi.org/10.1109/ECOC66593.2025.11263289).
+- Rosa Brusin et al. (2025). [Performance analysis of 200G transceivers for next-generation intra-datacenter VCSEL-MMF links](https://doi.org/10.1364/oe.565296).
+
+See the [central bibliography](publications.html) for source and verification context.
+
 ## Why use VCSELs for short-reach optical interconnects?
 
 Direct modulation and array integration can simplify short-reach transmitters. Bandwidth, thermal behavior and coupling remain design constraints. [Related research](https://doi.org/10.1109/optima67660.2025.11380308).
