@@ -2,7 +2,7 @@
 
 The following explanations describe general engineering principles. Linked papers provide relevant research context; quantitative claims require checking the original experimental reports.
 
-## Longitudinal power monitoring (LPM): publications
+## Publications
 
 - Andrenacci et al. (2025). [DSP-based Nonlinear Interference Estimation using Linear Least Squares Longitudinal Power Monitoring](https://doi.org/10.1109/JLT.2025.3532100).
 - Bosco et al. (2025). [DSP-Based Nonlinear SNR Estimation via Longitudinal Power Monitoring in Commercial Coherent Receivers](https://doi.org/10.1109/icton67126.2025.11125018).
@@ -10,12 +10,11 @@ The following explanations describe general engineering principles. Linked paper
 - Pilori et al. (2025). [Experimental Demonstration of Longitudinal Power Monitoring over a Mixed Fiber Link](https://doi.org/10.1109/LPT.2025.3590274).
 - Andrenacci et al. (2025). [Implementation Penalties for Nonlinear Interference Estimation with Linear Least Squares Longitudinal Power Monitoring](https://doi.org/10.1364/OFC.2025.W3E.5).
 - Pilori et al. (2026). [LPM-based NLI Estimation over Heterogeneous Links: Analysis and Comparison](https://doi.org/10.1109/jlt.2026.3662004).
-
 - Lorenzo Andrenacci; Gabriella Bosco; Yanchao Jiang; Antonino Nespola; Stefano Straullu; Stefano Piciaccia; Dario Pilori (2024). [Nonlinear Noise Estimation using Linear Least Squares-based Longitudinal Power Monitoring](https://hdl.handle.net/11583/2990823). ECOC 2024, 172–175.
 - Lorenzo Andrenacci; Stefano Straullu; Antonino Nespola; Gabriella Bosco; Pierluigi Poggiolini; Stefano Piciaccia; Dario Pilori (2024). [Experimental Demonstration of Linear Least Squares-based Longitudinal Power Monitoring over a Raman-amplified C+L Link](https://hdl.handle.net/11583/2990824). ECOC 2024, 503–506.
 - Dario Pilori; Stefano Straullu; Antonino Nespola; Lorenzo Andrenacci; Stefano Piciaccia; Gabriella Bosco (2026). [Accuracy of LPM-based NLI Estimation over a Heterogeneous Link](https://doi.org/10.1364/OFC.2026.W2A.49). OFC 2026, W2A.49.
 
-Source: [central bibliography](publications.html) and [institutional research archive](https://iris.polito.it/cris/rp/rp10160).
+See the [central bibliography](publications.html) for source and verification context.
 
 ## Scientific questions and answers
 
