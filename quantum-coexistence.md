@@ -1,6 +1,12 @@
 # Quantum-classical coexistence in optical fiber networks
 
-## Experimental reference
+## Publications
+
+- Nespola et al. (2026). [Characterizing filter suppression requirements for entanglement distribution in quantum-classical optical systems](https://doi.org/10.1117/12.3079097).
+
+See the [central bibliography](publications.html) for source and verification context.
+
+## Reference notes
 
 Antonino Nespola, Stefano Straullu, Jake Smith and Roberto Proietti, [Characterizing filter suppression requirements for entanglement distribution in quantum-classical optical systems](https://doi.org/10.1117/12.3079097), SPIE Quantum West 2026. [Institutional abstract](https://iris.polito.it/handle/11583/3008409).
 
