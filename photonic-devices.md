@@ -1,5 +1,17 @@
 # High-power photodetectors and RF MEMS
 
+## Publications
+
+- Fan, L.; Chen, R. T.; Nespola, A.; Wu, M. C. (1998). [Universal MEMS platforms for passive RF components: suspended inductors and variable capacitors](https://doi.org/10.1109/MEMSYS.1998.659724).
+- Nespola et al. (1998). [Failure analysis of travelling wave MSM distributed photodetectors](https://doi.org/10.1109/IEDM.1998.746445).
+- Nespola, A.; Chau, T.; Wu, M. C.; Ghione, G. (1999). [Analysis of failure mechanisms in velocity-matched distributed photodetectors](https://doi.org/10.1049/ip-opt:19990457).
+- Islam et al. (1999). [Distributed Balanced Photodetectors for High-Performance RF Photonic Links](https://citeseerx.ist.psu.edu/document?doi=f2862a1fc5655c48ea5716b7adf19855815a1de8&repid=rep1&type=pdf). IEEE Photonics Technology Letters 11(4), 457.
+- Islam, M. S.; Jung, T.; Itoh, T.; Wu, M. C.; Nespola, A.; Sivco, D. L.; Cho, A. Y. (2002). [High Power and Highly Linear Monolithically Integrated Distributed Balanced Photodetectors](https://www.ece.ucdavis.edu/~saif/pub/papers/JLT-02.pdf). Journal of Lightwave Technology 20(2), 285–295.
+- Islam et al. (2000). Correlation between the failure mechanism and dark currents of high power photodetectors. (bibliographic verification pending).
+- Wu et al. (1998). Recent progresses in high frequency, high power photodetectors. (bibliographic verification pending).
+
+See the [central bibliography](publications.html) for source and verification context.
+
 ## Why distribute optical absorption in a high-speed photodetector?
 Distributed absorption reduces local carrier density, mitigating field screening and saturation. [Nespola et al., 1999](https://doi.org/10.1049/ip-opt:19990457).
 
