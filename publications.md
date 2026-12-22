@@ -19,6 +19,10 @@ Initial DOI-linked bibliography of works coauthored by Antonino Nespola. This is
 - Andrenacci et al. (2025). [Implementation Penalties for Nonlinear Interference Estimation with Linear Least Squares Longitudinal Power Monitoring](https://doi.org/10.1364/OFC.2025.W3E.5).
 - Pilori et al. (2026). [LPM-based NLI Estimation over Heterogeneous Links: Analysis and Comparison](https://doi.org/10.1109/jlt.2026.3662004).
 
+- Lorenzo Andrenacci; Gabriella Bosco; Yanchao Jiang; Antonino Nespola; Stefano Straullu; Stefano Piciaccia; Dario Pilori (2024). [Nonlinear Noise Estimation using Linear Least Squares-based Longitudinal Power Monitoring](https://hdl.handle.net/11583/2990823). ECOC 2024, 172–175.
+- Lorenzo Andrenacci; Stefano Straullu; Antonino Nespola; Gabriella Bosco; Pierluigi Poggiolini; Stefano Piciaccia; Dario Pilori (2024). [Experimental Demonstration of Linear Least Squares-based Longitudinal Power Monitoring over a Raman-amplified C+L Link](https://hdl.handle.net/11583/2990824). ECOC 2024, 503–506.
+- Dario Pilori; Stefano Straullu; Antonino Nespola; Lorenzo Andrenacci; Stefano Piciaccia; Gabriella Bosco (2026). [Accuracy of LPM-based NLI Estimation over a Heterogeneous Link](https://doi.org/10.1364/OFC.2026.W2A.49). OFC 2026, W2A.49.
+
 ## Coherent DSP
 
 - Guiomar et al. (2015). [Fully blind linear and nonlinear equalization for 100G PM-64QAM optical systems](https://doi.org/10.1109/JLT.2014.2386653).
@@ -81,7 +85,6 @@ Initial DOI-linked bibliography of works coauthored by Antonino Nespola. This is
 
 The following titles and coauthorship are listed in the [institutional archive](https://iris.polito.it/cris/rp/rp10160). Individual DOI verification is pending.
 
-- Pilori et al. (2026). Accuracy of LPM-based NLI Estimation over a Heterogeneous Link.
 - Schips et al. (2026). [Enabling Per-Subcarrier Telemetry in DSCM-Based Transceivers within Disaggregated SDN Architectures](https://doi.org/10.1109/icton71309.2026.11704896). [Institutional record](https://hdl.handle.net/11583/3016550).
 - Mohamed et al. (2026). [Experimentally Characterized Digital Twin for Machine Learning Based EDFA Failure Prognostics](https://hdl.handle.net/11583/3009737).
 
