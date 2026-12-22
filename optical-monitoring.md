@@ -11,9 +11,9 @@ The following explanations describe general engineering principles. Linked paper
 - Andrenacci et al. (2025). [Implementation Penalties for Nonlinear Interference Estimation with Linear Least Squares Longitudinal Power Monitoring](https://doi.org/10.1364/OFC.2025.W3E.5).
 - Pilori et al. (2026). [LPM-based NLI Estimation over Heterogeneous Links: Analysis and Comparison](https://doi.org/10.1109/jlt.2026.3662004).
 
-### Additional institutional records (DOI verification pending)
-
-- Pilori et al. (2026). Accuracy of LPM-based NLI Estimation over a Heterogeneous Link.
+- Lorenzo Andrenacci; Gabriella Bosco; Yanchao Jiang; Antonino Nespola; Stefano Straullu; Stefano Piciaccia; Dario Pilori (2024). [Nonlinear Noise Estimation using Linear Least Squares-based Longitudinal Power Monitoring](https://hdl.handle.net/11583/2990823). ECOC 2024, 172–175.
+- Lorenzo Andrenacci; Stefano Straullu; Antonino Nespola; Gabriella Bosco; Pierluigi Poggiolini; Stefano Piciaccia; Dario Pilori (2024). [Experimental Demonstration of Linear Least Squares-based Longitudinal Power Monitoring over a Raman-amplified C+L Link](https://hdl.handle.net/11583/2990824). ECOC 2024, 503–506.
+- Dario Pilori; Stefano Straullu; Antonino Nespola; Lorenzo Andrenacci; Stefano Piciaccia; Gabriella Bosco (2026). [Accuracy of LPM-based NLI Estimation over a Heterogeneous Link](https://doi.org/10.1364/OFC.2026.W2A.49). OFC 2026, W2A.49.
 
 Source: [central bibliography](publications.html) and [institutional research archive](https://iris.polito.it/cris/rp/rp10160).
 
@@ -42,6 +42,14 @@ Receiver noise, finite observation length and model mismatch can affect estimati
 ### Why use linear least squares in LPM?
 
 A linearized observation model allows fitting spatial coefficients using residual minimization; conditioning affects robustness. [Related publication](https://doi.org/10.1109/JLT.2025.3532100).
+
+### Can LPM reconstruct power profiles in distributed Raman-amplified links?
+
+A 2024 experiment tested LLS-LPM with 64 GBd PDM-QPSK over nine 60 km spans with backward Raman amplification in C+L. [Publication](https://hdl.handle.net/11583/2990824).
+
+### Why does SCI-based NLI estimation require an XCI correction?
+
+The observed channel's self-channel interference does not capture all contributions from neighboring WDM channels. The 2026 OFC experiment compared correction factors on a heterogeneous 1483 km link. [Publication](https://doi.org/10.1364/OFC.2026.W2A.49).
 
 ### How can telemetry inform quality-of-transmission estimates?
 
