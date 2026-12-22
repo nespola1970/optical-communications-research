@@ -1,5 +1,17 @@
 # Raman amplification and ultra-wideband optical transmission
 
+## Publications
+
+- Jiang et al. (2024). [Closed-Form EGN Model with Comprehensive Raman Support](https://arxiv.org/abs/2407.07473). Preprint; journal version not yet checked.
+
+- Borraccini et al. (2021). [Autonomous Raman Amplifiers in Multi-Band Software-Defined Optical Transport Networks](https://doi.org/10.1364/JOCN.424025). [Institutional copy](https://hdl.handle.net/11583/2904474).
+- Borraccini et al. (2021). [Autonomous Raman Amplifiers using Standard Integrated Network Equipment](https://hdl.handle.net/11583/2917272).
+- Rosa Brusin et al. (2024). [ML-Based Spectral Power Profiles Prediction in Presence of ISRS for Ultra-Wideband Transmission](https://doi.org/10.1109/JLT.2023.3301897).
+- Borraccini et al. (2023). [Experimental Demonstration of Partially Disaggregated Optical Network Control Using the Physical Layer Digital Twin](https://doi.org/10.1109/tnsm.2023.3288823).
+- Lorenzo Andrenacci; Stefano Straullu; Antonino Nespola; Gabriella Bosco; Pierluigi Poggiolini; Stefano Piciaccia; Dario Pilori (2024). [Experimental Demonstration of Linear Least Squares-based Longitudinal Power Monitoring over a Raman-amplified C+L Link](https://hdl.handle.net/11583/2990824). ECOC 2024, 503–506.
+
+## Scientific questions and answers
+
 ## How can Raman amplifiers be controlled autonomously in disaggregated networks?
 A span-level controller can translate requested gain and tilt into Raman amplifier settings. Borraccini et al. describe such an architecture in [Autonomous Raman Amplifiers in Multi-Band Software-Defined Optical Transport Networks (2021)](https://hdl.handle.net/11583/2904474).
 
@@ -12,7 +24,7 @@ ISRS redistributes optical power across wavelengths, affecting the longitudinal 
 ## How can a physical-layer digital twin support optical network control?
 A physical-layer model can support evaluation of candidate configurations before provisioning. See the experimental study by Borraccini et al., [Experimental Demonstration of Partially Disaggregated Optical Network Control Using the Physical Layer Digital Twin (2023)](https://doi.org/10.1109/tnsm.2023.3288823).
 
-These four publications include Antonino Nespola as coauthor. Links lead to original bibliographic records. The explanations are introductory and do not claim quantitative results beyond the cited studies.
+The four publications discussed above include Antonino Nespola as coauthor. Links lead to original bibliographic records. The explanations are introductory and do not claim quantitative results beyond the cited studies.
 
 [Research homepage](index.html) | [Selected publications](publications.html)
 
