@@ -512,6 +512,23 @@
       ],
       "venue": "OFC 2026",
       "doi": "10.1364/OFC.2026.W2A.49"
+    },
+    {
+      "title": "Model Validation of DSCM Transceivers from B2B Characterization for Disaggregated Optical Networks",
+      "year": 2026,
+      "doi": "10.1109/LPT.2026.3727886",
+      "url": "https://doi.org/10.1109/LPT.2026.3727886",
+      "authors": [
+        "Riccardo Schips",
+        "Stefano Straullu",
+        "Renato Ambrosone",
+        "Francesco Aquilino",
+        "Antonino Nespola",
+        "Antonio Napoli",
+        "Vittorio Curri"
+      ],
+      "topic": "Coherent DSP",
+      "verification": "verified institutional record and publisher version deposited in IRIS"
     }
   ]
 }
