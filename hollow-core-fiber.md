@@ -1,12 +1,14 @@
 # Hollow-core fiber transmission
 
-## Selected publications
+## Publications
 
 - Nespola et al. (2019). [Record PM-16QAM and PM-QPSK transmission distance (125 and 340 km) over hollow-core-fiber](https://hdl.handle.net/11583/2948098).
 - Nespola et al. (2020). [Transmission of 61 C-band Channels with L-band Interferers over Record 618km of Hollow-Core-Fiber](https://doi.org/10.1364/OFC.2020.Th4B.5).
 - Nespola et al. (2021). [Transmission of 61 C-Band Channels Over Record Distance of Hollow-Core-Fiber With L-Band Interferers](https://doi.org/10.1109/JLT.2020.3047670).
 - Nespola et al. (2021). [Ultra-Long-Haul WDM Transmission in a Reduced Inter-Modal Interference NANF Hollow-Core Fiber](https://doi.org/10.1364/OFC.2021.F3B.5).
 - Ali et al. (2026). [Benefits of Selective Hollow-Core Fiber Deployment for 6G X-Haul in Converged Metro-Access Networks](https://doi.org/10.23919/ondm68511.2026.11618872).
+
+See the [central bibliography](publications.html) for source and verification context.
 
 ## Experimental milestones
 
