@@ -4,6 +4,8 @@ General engineering background with related research references. Numerical examp
 
 ## Publications
 
+- F. Aquilino; A. Nespola; A. M. Rosa Brusin; F. Forghieri; A. Carena (2024). [Experimental demonstration of variable rate SWDM VCSEL-MMF systems for 400Gb links](https://doi.org/10.1109/ipc60965.2024.10799561). IEEE Photonics Conference (IPC). [Source](https://hdl.handle.net/11583/2997197).
+
 - Rosa Brusin et al. (2026). [High-Speed Intra-Datacenter Connections Based on VCSEL-MMF Links: Advances and Solutions](https://doi.org/10.1364/SPPCOM.2026.SpTu1H.2).
 - Rosa Brusin et al. (2025). [Challenges and Solutions for High-Speed Intra-Datacenter Connections Based on VCSEL-MMF Links](https://doi.org/10.1109/optima67660.2025.11380308).
 - Rosa Brusin et al. (2025). [DMT vs PAM: an Experimental Comparison over VCSEL-MMF Links for Intra-Datacenter Connections](https://doi.org/10.1109/ECOC66593.2025.11263289).
@@ -87,3 +89,7 @@ The [2025 Optics Express study](https://doi.org/10.1364/OE.565296) evaluated mod
 
 ### How should wavelength-dependent modal bandwidth be assessed in SWDM links?
 Compare the channel response and achievable error rate at each wavelength under consistent launch and receiver conditions; a single-wavelength measurement does not establish the performance of all lanes.
+
+### Can wavelength-dependent rate adaptation improve SWDM reach?
+
+The IPC 2024 experiment reported aggregate 400 Gb/s over up to 125 m of OM4 using variable rates and MLSE processing. The result is specific to the tested configuration. [Study](https://hdl.handle.net/11583/2997197).
