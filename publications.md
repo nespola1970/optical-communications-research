@@ -31,6 +31,10 @@ Initial DOI-linked bibliography of works coauthored by Antonino Nespola. This is
 
 ## Optical networking and telemetry
 
+- Cecilia Clivati; Renato Ambrosone; Davide Calonico; Francesco Carpentieri; Rossella Centonze; Simone Donadello; Aladino Govoni; André Herrero; Marianna Hovsepyan; Filippo Levi; Lucia Margheriti; Antonino Nespola; Federico Notarstefano; Stefano Straullu; Maurizio Vassallo; Emanuele Virgillito; Vittorio Curri (2026). [Seismic monitoring and cable supervision on optical data networks: requirements, challenges, and results](https://doi.org/10.1364/jocn.590258). Journal of Optical Communications and Networking 18(8), C127–C136. [Source](https://opg.optica.org/jocn/virtual_issue.cfm?vid=696).
+
+- A. Kretsis; P. Soumplis; R. Ambrosone; A. Giorgetti; R. Casellas; R. Schips; V. Curri; P. Armingol Robles; O. González de Dios; A. G. Buendía López; E. Fernández; A. Nespola; E. Varvarigos (2026). [Telemetry-Driven Scale-Across over On-Demand Optical Slices in Federated Data Centres](https://doi.org/10.1364/ECEOC.2026.Tu2_Ex15). ECOC, Tu2_Ex15. [Source](https://hdl.handle.net/11583/3018160).
+
 - Ambrosone et al. (2026). [Open-Source Telemetry Plane for Integrating Optical Sensing with Network Orchestration: ML-Aided Alerts for Proactive Restoration](https://doi.org/10.1364/OFC.2026.M3Z.2).
 
 - Ambrosone et al. (2026). [ML-Aided Transponder-Native SOP Sensing for Proactive Restoration in Live Metro Data Center Xchange](https://doi.org/10.1364/eceoc.2026.tu2_ex13). Institutional metadata; DOI resolution not independently checked.
@@ -50,6 +54,8 @@ Initial DOI-linked bibliography of works coauthored by Antonino Nespola. This is
 - Mohamed et al. (2026). [Reinforcement Learning to Enhance Digital Twin Based EDFA Fault Prediction in Optical Networks](https://doi.org/10.1109/lpt.2026.3681516).
 
 ## Datacenter optical interconnects
+
+- F. Aquilino; A. Nespola; A. M. Rosa Brusin; F. Forghieri; A. Carena (2024). [Experimental demonstration of variable rate SWDM VCSEL-MMF systems for 400Gb links](https://doi.org/10.1109/ipc60965.2024.10799561). IEEE Photonics Conference (IPC). [Source](https://hdl.handle.net/11583/2997197).
 
 - Rosa Brusin et al. (2026). [High-Speed Intra-Datacenter Connections Based on VCSEL-MMF Links: Advances and Solutions](https://doi.org/10.1364/SPPCOM.2026.SpTu1H.2).
 
@@ -90,7 +96,6 @@ The following titles and coauthorship are listed in the [institutional archive](
 - Schips et al. (2026). [Enabling Per-Subcarrier Telemetry in DSCM-Based Transceivers within Disaggregated SDN Architectures](https://doi.org/10.1109/icton71309.2026.11704896). [Institutional record](https://hdl.handle.net/11583/3016550).
 - Mohamed et al. (2026). [Experimentally Characterized Digital Twin for Machine Learning Based EDFA Failure Prognostics](https://hdl.handle.net/11583/3009737).
 
-- Clivati et al. (2026). Seismic monitoring and cable supervision on optical data networks: requirements, challenges, and results.
 
 ## Photodetectors and MEMS
 
@@ -110,6 +115,8 @@ The following three records are listed on the [author's ResearchGate publication
 - Curri, V.; Nespola, A.; Tenenbaum, S. (2004). Optimization of hybrid fiber amplifiers on dispersion managed links.
 
 ## Hollow-core fiber transmission
+
+- A. Nespola; S. R. Sandoghchi; L. Hooper; M. Alonso; T. D. Bradley; H. Sakr; G. T. Jasion; E. Numkam Fokoua; S. Straullu; G. Bosco; A. Carena; Y. Jiang; A. M. Rosa Brusin; Y. Chen; J. R. Hayes; F. Forghieri; D. J. Richardson; F. Poletti; P. Poggiolini (2023). [Ultra-Long-Haul WDM PM-16QAM Transmission in a Reduced Inter-Modal Interference NANF](https://doi.org/10.1109/ipc57732.2023.10360760). IEEE Photonics Conference (IPC). [Source](https://hdl.handle.net/11583/2986508).
 
 - Nespola et al. (2019). [Record PM-16QAM and PM-QPSK transmission distance (125 and 340 km) over hollow-core-fiber](https://hdl.handle.net/11583/2948098).
 - Nespola et al. (2020). [Transmission of 61 C-band Channels with L-band Interferers over Record 618km of Hollow-Core-Fiber](https://doi.org/10.1364/OFC.2020.Th4B.5).
