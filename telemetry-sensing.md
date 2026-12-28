@@ -2,6 +2,10 @@
 
 ## Publications
 
+- Cecilia Clivati; Renato Ambrosone; Davide Calonico; Francesco Carpentieri; Rossella Centonze; Simone Donadello; Aladino Govoni; André Herrero; Marianna Hovsepyan; Filippo Levi; Lucia Margheriti; Antonino Nespola; Federico Notarstefano; Stefano Straullu; Maurizio Vassallo; Emanuele Virgillito; Vittorio Curri (2026). [Seismic monitoring and cable supervision on optical data networks: requirements, challenges, and results](https://doi.org/10.1364/jocn.590258). Journal of Optical Communications and Networking 18(8), C127–C136. [Source](https://opg.optica.org/jocn/virtual_issue.cfm?vid=696).
+
+- A. Kretsis; P. Soumplis; R. Ambrosone; A. Giorgetti; R. Casellas; R. Schips; V. Curri; P. Armingol Robles; O. González de Dios; A. G. Buendía López; E. Fernández; A. Nespola; E. Varvarigos (2026). [Telemetry-Driven Scale-Across over On-Demand Optical Slices in Federated Data Centres](https://doi.org/10.1364/ECEOC.2026.Tu2_Ex15). ECOC, Tu2_Ex15. [Source](https://hdl.handle.net/11583/3018160).
+
 - Ambrosone et al. (2026). [Open-Source Telemetry Plane for Integrating Optical Sensing with Network Orchestration: ML-Aided Alerts for Proactive Restoration](https://doi.org/10.1364/OFC.2026.M3Z.2).
 - Ambrosone et al. (2026). [ML-Aided Transponder-Native SOP Sensing for Proactive Restoration in Live Metro Data Center Xchange](https://doi.org/10.1364/eceoc.2026.tu2_ex13). Institutional metadata; DOI resolution not independently checked.
 - Kretsis et al. (2026). [Intent-Driven Slicing Across Federated Compute and Optical Transport Networks](https://doi.org/10.1364/ofc.2026.m3z.6).
@@ -12,7 +16,6 @@
 - Ambrosone et al. (2025). [Dynamic Service Provisioning and Control Relying on Time-Varying Telemetry-Driven QoT Digital-Twin](https://doi.org/10.23919/ondm65745.2025.11029362).
 - Clivati et al. (2025). [Proactive Sensing of Environmental Events Through Optical Data Networks: a Path to Intelligent Resilience](https://doi.org/10.1109/ecoc66593.2025.11263064).
 - Schips et al. (2026). [Enabling Per-Subcarrier Telemetry in DSCM-Based Transceivers within Disaggregated SDN Architectures](https://doi.org/10.1109/icton71309.2026.11704896). [Institutional record](https://hdl.handle.net/11583/3016550).
-- Clivati et al. (2026). Seismic monitoring and cable supervision on optical data networks: requirements, challenges, and results. (bibliographic verification pending).
 - Malik et al. (2026). [Machine Learning–Based Detection and Classification of Overlapping Fiber Anomalies](https://doi.org/10.1109/LPT.2026.3678082).
 - Riccardo Schips; Stefano Straullu; Renato Ambrosone; Francesco Aquilino; Antonino Nespola; Antonio Napoli; Vittorio Curri (2026). [Model Validation of DSCM Transceivers from B2B Characterization for Disaggregated Optical Networks](https://doi.org/10.1109/LPT.2026.3727886). IEEE Photonics Technology Letters 38(22), 1845–1848. [Institutional record](https://hdl.handle.net/11583/3014931).
 
@@ -72,3 +75,7 @@ Assess detection delay, false alarms, service impact and restoration success und
 
 ### How can streaming telemetry be connected to proactive restoration?
 The [OFC 2026 demonstration](https://doi.org/10.1364/OFC.2026.M3Z.2) combines polarization sensing, streamed measurements and machine-learning alerts with network orchestration. Evaluate the alert-to-action latency separately from classifier accuracy.
+
+### How can compute telemetry drive optical slice adaptation?
+
+The ECOC 2026 demonstration used analytics to anticipate SLA pressure during distributed workloads and trigger QoT-validated changes to optical slices on a multivendor testbed. [Study](https://doi.org/10.1364/ECEOC.2026.Tu2_Ex15).
