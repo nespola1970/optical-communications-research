@@ -2,6 +2,8 @@
 
 ## Publications
 
+- A. Nespola; S. R. Sandoghchi; L. Hooper; M. Alonso; T. D. Bradley; H. Sakr; G. T. Jasion; E. Numkam Fokoua; S. Straullu; G. Bosco; A. Carena; Y. Jiang; A. M. Rosa Brusin; Y. Chen; J. R. Hayes; F. Forghieri; D. J. Richardson; F. Poletti; P. Poggiolini (2023). [Ultra-Long-Haul WDM PM-16QAM Transmission in a Reduced Inter-Modal Interference NANF](https://doi.org/10.1109/ipc57732.2023.10360760). IEEE Photonics Conference (IPC). [Source](https://hdl.handle.net/11583/2986508).
+
 - Nespola et al. (2019). [Record PM-16QAM and PM-QPSK transmission distance (125 and 340 km) over hollow-core-fiber](https://hdl.handle.net/11583/2948098).
 - Nespola et al. (2020). [Transmission of 61 C-band Channels with L-band Interferers over Record 618km of Hollow-Core-Fiber](https://doi.org/10.1364/OFC.2020.Th4B.5).
 - Nespola et al. (2021). [Transmission of 61 C-Band Channels Over Record Distance of Hollow-Core-Fiber With L-Band Interferers](https://doi.org/10.1109/JLT.2020.3047670).
@@ -48,3 +50,7 @@ Multi-channel loading exposes spectral interactions and system-wide performance 
 
 ### What determines the benefit of selective hollow-core deployment?
 Latency requirements, route length, interfaces, amplification and deployment costs all matter.
+
+### How does PM-16QAM extend the evidence base for long-haul NANF transmission?
+
+The 2023 IPC experiment recirculated 41 C-band channels at 32 GBaud over 1150 km, reporting mean GMI of 7.14 bits/symbol; selected channels exceeded 1500 km. These are laboratory loop results, not installed-link reach. [Study](https://hdl.handle.net/11583/2986508).
