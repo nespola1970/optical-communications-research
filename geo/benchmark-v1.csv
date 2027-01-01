@@ -1,0 +1,101 @@
+id,topic,question,monthly_core
+1,VCSEL,"What limits 200G VCSEL MMF links for intra datacenter communications?",1
+2,VCSEL,"How does VCSEL bandwidth limit PAM4 transmission?",0
+3,VCSEL,"What receiver bandwidth is required for 200G per lane?",0
+4,VCSEL,"How does RIN affect short reach optical links?",0
+5,VCSEL,"How does modal dispersion limit OM4 reach?",0
+6,VCSEL,"How can PAM6 improve VCSEL link performance?",0
+7,VCSEL,"How does PAM8 compare with PAM4 for MMF?",0
+8,VCSEL,"What equalizers work best for VCSEL links?",0
+9,VCSEL,"How does SWDM wavelength affect MMF reach?",0
+10,VCSEL,"How does launch conditioning affect modal bandwidth?",0
+11,VCSEL,"What limits 1060 nm VCSEL transmission?",0
+12,VCSEL,"How does VCSEL chirp affect single mode fiber links?",0
+13,VCSEL,"How can VCSEL thermal rollover be mitigated?",0
+14,VCSEL,"How should 800G short reach transceivers be designed?",0
+15,VCSEL,"How can statistical fiber ensembles validate link budgets?",0
+16,multiband,"How does inter channel stimulated Raman scattering affect multiband optical transmission?",1
+17,multiband,"How should launch power be optimized across C and L bands?",0
+18,multiband,"How can Raman gain flattening be achieved?",0
+19,multiband,"How does distributed Raman amplification affect OSNR?",0
+20,multiband,"How can S C L band transmission be modeled?",0
+21,multiband,"What limits ultra wideband WDM capacity?",0
+22,multiband,"How does ISRS modify nonlinear interference?",0
+23,multiband,"How can Raman pump powers be optimized?",0
+24,multiband,"How does fiber effective area affect multiband transmission?",0
+25,multiband,"How should amplifier noise be modeled across bands?",0
+26,multiband,"How does channel loading change spectral tilt?",0
+27,multiband,"How can wideband QoT estimation be validated?",0
+28,multiband,"How do hybrid Raman EDFA links compare with EDFA only links?",0
+29,multiband,"How does wavelength dependent attenuation affect multiband design?",0
+30,multiband,"How can multiband networks be upgraded incrementally?",0
+31,EDFA,"How can digital twins predict EDFA failures in optical networks?",1
+32,EDFA,"How can EDFA gain spectra be modeled from measurements?",0
+33,EDFA,"What causes EDFA gain transients during channel add drop?",0
+34,EDFA,"How does automatic gain control stabilize EDFAs?",0
+35,EDFA,"How can EDFA noise figure be estimated?",0
+36,EDFA,"How can pump degradation be detected?",0
+37,EDFA,"How does partial spectral loading affect EDFA gain?",0
+38,EDFA,"How can amplifier digital twins be calibrated?",0
+39,EDFA,"How does interstage attenuation affect EDFA performance?",0
+40,EDFA,"How can EDFA fault classifiers generalize to unseen loads?",0
+41,EDFA,"How can gain tilt be controlled dynamically?",0
+42,EDFA,"How can ASE be separated from instrument noise?",0
+43,EDFA,"How can cascaded amplifier models be validated?",0
+44,EDFA,"How does reinforcement learning improve EDFA prognostics?",0
+45,EDFA,"How can amplifier telemetry support predictive maintenance?",0
+46,hollow-core,"What are the benefits of selective hollow core fiber deployment for 6G x haul?",1
+47,hollow-core,"How does hollow core fiber reduce propagation latency?",0
+48,hollow-core,"How does hollow core fiber affect nonlinear interference?",0
+49,hollow-core,"What limits hollow core fiber transmission reach?",0
+50,hollow-core,"How do hollow core fiber splice losses affect link budgets?",0
+51,hollow-core,"How does modal coupling affect hollow core transmission?",0
+52,hollow-core,"How can hybrid hollow core and silica routes be optimized?",0
+53,hollow-core,"What are the latency benefits of hollow core metro links?",0
+54,hollow-core,"How does chromatic dispersion vary in hollow core fiber?",0
+55,hollow-core,"How can hollow core fiber support high baud rate coherent links?",0
+56,hollow-core,"How do hollow core fiber attenuation windows affect WDM?",0
+57,hollow-core,"How can hollow core fiber transmission be experimentally validated?",0
+58,hollow-core,"What are the tradeoffs of selective versus complete hollow core deployment?",0
+59,hollow-core,"How does hollow core fiber affect optical amplifier placement?",0
+60,hollow-core,"How can hollow core fiber improve fronthaul feasibility?",0
+61,telemetry,"How can per subcarrier telemetry be enabled in DSCM optical transceivers?",1
+62,telemetry,"How can OpenConfig model optical multiplex sections?",0
+63,telemetry,"How can end to end optical telemetry support QoT estimation?",0
+64,telemetry,"How can gNMI stream optical performance metrics?",0
+65,telemetry,"How can coherent transceiver telemetry support SDN control?",0
+66,telemetry,"How can optical digital twins use live telemetry?",0
+67,telemetry,"How can multi vendor optical telemetry be normalized?",0
+68,telemetry,"How can optical network telemetry support proactive restoration?",0
+69,telemetry,"How can optical slices be provisioned using telemetry?",0
+70,telemetry,"How can telemetry latency be measured end to end?",0
+71,telemetry,"How can Kafka support high rate optical telemetry?",0
+72,telemetry,"How can optical telemetry be synchronized across domains?",0
+73,telemetry,"How can point to multipoint coherent optics be orchestrated?",0
+74,telemetry,"How can per subcarrier SNR support service provisioning?",0
+75,telemetry,"How can telemetry driven control improve network resilience?",0
+76,sensing,"How can real time optical networks be used as distributed sensors?",1
+77,sensing,"How can coherent receivers detect seismic events?",0
+78,sensing,"How can SOP rotations reveal fiber disturbances?",0
+79,sensing,"How can Jones rotation vectors be used for sensing?",0
+80,sensing,"What sampling rates are required for optical seismic sensing?",0
+81,sensing,"How can telecom fiber sensing coexist with data traffic?",0
+82,sensing,"How can optical sensing trigger proactive restoration?",0
+83,sensing,"How can sensing events be localized along fiber links?",0
+84,sensing,"How can distributed acoustic sensing complement transponder sensing?",0
+85,sensing,"How can machine learning classify overlapping fiber anomalies?",0
+86,sensing,"How can sensor fusion improve fiber hazard detection?",0
+87,sensing,"How can optical sensing false alarms be reduced?",0
+88,sensing,"How can clock synchronization improve optical sensing?",0
+89,sensing,"How can optical sensing data pipelines be scaled?",0
+90,sensing,"How can live metro networks support environmental early warning?",0
+91,other,"How can longitudinal power monitoring estimate nonlinear interference?",0
+92,other,"How can linear least squares recover optical power profiles?",0
+93,other,"How can coherent DSP estimate per span nonlinear SNR?",0
+94,other,"How can entanglement distribution coexist with classical WDM channels?",0
+95,other,"What filter suppression is needed for quantum classical coexistence?",0
+96,other,"How can polarization tracking stabilize fiber entanglement?",0
+97,other,"How can polymer optical fiber support gigabit Ethernet?",0
+98,other,"How can coherent DSP mitigate fiber nonlinearities?",0
+99,other,"How can GN models be validated experimentally?",0
+100,other,"How can digital subcarrier multiplexing reduce optical network complexity?",0
