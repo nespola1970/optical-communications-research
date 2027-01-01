@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-01",
+  "engine": "ChatGPT web search; underlying provider unspecified; fast/slow modes",
+  "benchmark": "geo/benchmark-v1.csv",
+  "sample": 6,
+  "assessable": 5,
+  "publication_hits": 4,
+  "site_hits": 0,
+  "rows": [
+    {
+      "id": 1,
+      "mode": "fast",
+      "publication_hit": "yes",
+      "site_hit": "no",
+      "evidence": "https://pubmed.ncbi.nlm.nih.gov/40984504/",
+      "doi": "10.1364/OE.565296"
+    },
+    {
+      "id": 16,
+      "mode": "fast",
+      "publication_hit": "no",
+      "site_hit": "no",
+      "evidence": "https://opg.optica.org/abstract.cfm?uri=ofc-2018-Th1C.3",
+      "doi": ""
+    },
+    {
+      "id": 31,
+      "mode": "fast",
+      "publication_hit": "yes",
+      "site_hit": "no",
+      "evidence": "https://opg.optica.org/abstract.cfm?uri=OFC-2026-Th2A.19",
+      "doi": ""
+    },
+    {
+      "id": 46,
+      "mode": "fast",
+      "publication_hit": "yes",
+      "site_hit": "no",
+      "evidence": "https://xplorestaging.ieee.org/document/11618872 ; https://www.linkedin.com/posts/ahtishamali11_6g-planet-ondm2026-activity-7461140795547418624-3NJ9",
+      "doi": "10.23919/ONDM68511.2026.11618872"
+    },
+    {
+      "id": 61,
+      "mode": "fast+slow",
+      "publication_hit": "unknown",
+      "site_hit": "unknown",
+      "evidence": "",
+      "doi": ""
+    },
+    {
+      "id": 76,
+      "mode": "slow",
+      "publication_hit": "yes",
+      "site_hit": "no",
+      "evidence": "https://iris.polito.it/handle/11583/3010938",
+      "doi": "10.1364/JOCN.587846"
+    }
+  ],
+  "notes": "Returned evidence only; not ranked SERP or AI citations. Query 61 had no clearly attributable exact-query results in batched output; excluded. Google/Bing direct SERP and live homepage/sitemap fetch unavailable. Repository 13/13 Markdown sources, 1/13 explicit front matter, 51 distinct DOI strings in central bibliography; not all resolved. Three DOI metadata matches above; two direct DOI opens failed in tool. No prior comparable baseline."
+}
